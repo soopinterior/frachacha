@@ -1,0 +1,10 @@
+프차차 홈페이지 사진 출처 (모두 Pexels 무료 사진 · 상업적 이용 가능 · 실제 사람을 찍은 사진, AI 그림 아님)
+라이선스 안내: https://www.pexels.com/license/
+
+model-hero.jpg  (첫 화면 모델)   사진: ANTONI SHKRABA production   https://www.pexels.com/photo/8278869/
+meeting.jpg     (회의 장면)      사진: MART PRODUCTION             https://www.pexels.com/photo/7643748/
+hq.jpg          (본사 전용)      사진: Mikhail Nilov               https://www.pexels.com/photo/8297051/
+consultant.jpg  (상담 신청 옆)   사진: Felicity Tai                https://www.pexels.com/photo/7964422/
+
+※ 사진 속 인물은 프차차 직원·고객이 아닌 사진 모델입니다. 실제 직원·고객 사진이 생기면 같은 파일 이름으로 바꿔 넣으면 됩니다.
+※ 2026-12-19 교체: 처음 쓴 스튜디오 배경 사진을 빼고, 실제 사무실에서 찍은 동아시아인 모델 사진으로 바꿨습니다. 모델의 국적은 사진 정보에 나와 있지 않습니다.
