@@ -10,3 +10,7 @@ consultant.jpg  (상담 신청 옆)   헤드셋 쓴 상담 담당자
 
 ※ 홈페이지 맨 아래에 "화면 속 인물 사진은 실제 인물이 아닌 연출 이미지입니다"라고 표시해 두었습니다.
 ※ 이전에 쓴 Pexels 사진(실제 사람)은 뺐습니다.
+
+2026-12-19 추가: 첫 화면 큰 그림 카드 3장(ban-supply / ban-kitchen / ban-store)과 상품 고르기 칸 8장(cat-food / pack / kitchen / uniform / internet / cctv / pos / interior)도 챗지피티로 만든 연출 이미지입니다. 실제 판매 제품 사진이 아닙니다.
+원본(큰 그림)은 내려받기 폴더의 frachacha_ban_*.png, frachacha_cat_*.png 입니다.
+첫 화면에서 남자 모델 사진(model-hero.jpg)은 뺐고 파일만 남겨 두었습니다.
