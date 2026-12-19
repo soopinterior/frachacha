@@ -1,10 +1,12 @@
-프차차 홈페이지 사진 출처 (모두 Pexels 무료 사진 · 상업적 이용 가능 · 실제 사람을 찍은 사진, AI 그림 아님)
-라이선스 안내: https://www.pexels.com/license/
+프차차 홈페이지 사진 출처
 
-model-hero.jpg  (첫 화면 모델)   사진: ANTONI SHKRABA production   https://www.pexels.com/photo/8278869/
-meeting.jpg     (회의 장면)      사진: MART PRODUCTION             https://www.pexels.com/photo/7643748/
-hq.jpg          (본사 전용)      사진: Mikhail Nilov               https://www.pexels.com/photo/8297051/
-consultant.jpg  (상담 신청 옆)   사진: Felicity Tai                https://www.pexels.com/photo/7964422/
+2026-12-19 사장님 요청으로 네 장 모두 챗지피티(ChatGPT)로 새로 만든 이미지입니다. 실제 인물이 아닙니다.
+원본(큰 그림)은 내려받기 폴더의 frachacha_hero.png / frachacha_meeting.png / frachacha_hq.png / frachacha_consultant.png 입니다.
 
-※ 사진 속 인물은 프차차 직원·고객이 아닌 사진 모델입니다. 실제 직원·고객 사진이 생기면 같은 파일 이름으로 바꿔 넣으면 됩니다.
-※ 2026-12-19 교체: 처음 쓴 스튜디오 배경 사진을 빼고, 실제 사무실에서 찍은 동아시아인 모델 사진으로 바꿨습니다. 모델의 국적은 사진 정보에 나와 있지 않습니다.
+model-hero.jpg  (첫 화면 모델)   정장 차림 남자, 서울 사무실 창가 — 팔짱 낀 손 부분이 어색해서 가슴 위까지만 잘라 씀
+meeting.jpg     (회의 장면)      직장인 네 명 회의
+hq.jpg          (본사 전용)      책상에 앉은 구매 담당자
+consultant.jpg  (상담 신청 옆)   헤드셋 쓴 상담 담당자
+
+※ 홈페이지 맨 아래에 "화면 속 인물 사진은 실제 인물이 아닌 연출 이미지입니다"라고 표시해 두었습니다.
+※ 이전에 쓴 Pexels 사진(실제 사람)은 뺐습니다.
