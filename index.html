@@ -67,8 +67,10 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdro
 .rail .nav:hover{color:var(--blue);border-color:var(--blue)}
 .rail .nav.prev{left:-22px}.rail .nav.next{right:-22px}
 .rail .nav[hidden]{display:none}
-.bns{margin-top:30px}
-.bn{position:relative;flex:0 0 calc((100% - 32px)/3);aspect-ratio:1/1;border-radius:22px;overflow:hidden;scroll-snap-align:start;background:#d9dde3;color:#fff;display:block}
+.bns{margin-top:30px;--bw:max(calc((min(100vw,1120px) - 80px)/3),24vw);--pad:calc((100vw - 3*var(--bw) - 32px)/2)}
+.bns .track{padding:4px var(--pad) 6px;scroll-padding:0 var(--pad)}
+.bns .nav.prev{left:calc(var(--pad) - 24px)}.bns .nav.next{right:calc(var(--pad) - 24px)}
+.bn{position:relative;flex:0 0 var(--bw);aspect-ratio:1/1;border-radius:22px;overflow:hidden;scroll-snap-align:start;background:#d9dde3;color:#fff;display:block}
 .bn img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .bn:hover img{transform:scale(1.04)}
 .bn::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,16,30,0) 42%,rgba(10,16,30,.72) 100%)}
@@ -218,8 +220,9 @@ footer .biz{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
 .modal .btn{margin-top:20px;width:100%;height:50px}
 
 @media (max-width:960px){
-  .bn{flex-basis:calc((100% - 16px)/2)}
+  .bns{--bw:calc((100vw - 64px)/2);--pad:24px}
   .rail .nav.prev{left:-8px}.rail .nav.next{right:-8px}
+  .bns .nav.prev{left:6px}.bns .nav.next{right:6px}
   .svc,.lab{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr 1fr}
   .apply{grid-template-columns:1fr}
@@ -244,14 +247,16 @@ footer .biz{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
   .hero .cta{width:100%;flex-direction:column}
   .hero .cta .btn{width:100%}
   .hero .mini{gap:6px 14px;font-size:14px}
-  .bns{margin-top:22px}
-  .track{gap:12px;margin:0 -18px;padding:4px 18px 6px;scroll-padding:0 18px}
-  .bn{flex-basis:84%;border-radius:18px}
+  .bns{margin-top:22px;--bw:84vw;--pad:18px}
+  .track{gap:12px}
+  .qgrid{margin:20px -18px 0;padding:4px 18px 6px;scroll-padding:0 18px}
+  .bn{border-radius:18px}
   .bn .tx{left:20px;right:18px;bottom:20px}
   .bn b{font-size:24px}
   .bn small{font-size:14.5px;margin-top:7px}
   .rail .nav{width:40px;height:40px;margin-top:-20px;font-size:18px}
   .rail .nav.prev{left:-10px}.rail .nav.next{right:-10px}
+  .bns .nav.prev{left:4px}.bns .nav.next{right:4px}
   .quick{padding:36px 0 20px;margin-top:32px}
   .quick h2{font-size:22px}
   .qgrid{gap:10px}
@@ -339,8 +344,9 @@ footer .biz{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
         <a href="#hq" class="btn btn-white">본사 무료 구매진단</a>
       </div>
     </div>
-    <div class="rail bns">
-      <button type="button" class="nav prev" aria-label="이전" hidden>‹</button>
+  </div>
+  <div class="rail bns">
+      <button type="button" class="nav prev" aria-label="이전">‹</button>
       <div class="track">
         <a class="bn" href="#apply" data-pick="포장·소모품"><img src="images/ban-supply.jpg" alt="조리대 위에 놓인 채소와 포장용기" width="1000" height="1000"><div class="tx"><span class="lb">구매 · 유통 <i>비교견적</i></span><b>식자재·포장용기 비교</b><small>매달 쓰는 것부터 여러 공급사 조건으로</small></div></a>
         <a class="bn" href="#apply" data-pick="주방기기"><img src="images/ban-kitchen.jpg" alt="스테인리스 기기가 놓인 새 주방" width="1000" height="1000"><div class="tx"><span class="lb">주방기기 · 집기 <i>비교견적</i></span><b>주방기기, 살까 빌릴까</b><small>구매·렌탈 조건 비교 상담</small></div></a>
@@ -348,7 +354,6 @@ footer .biz{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
         <a class="bn navy" href="#hq"><img src="images/hq.jpg" alt="창가 책상에서 웃는 구매 담당자" width="1000" height="1000" loading="lazy"><div class="tx"><span class="lb">프랜차이즈 본사 <i>본사 전용</i></span><b>구매팀을 프차차에 맡기세요</b><small>가맹점 10~100개 본사 무료 구매진단</small></div></a>
       </div>
       <button type="button" class="nav next" aria-label="다음">›</button>
-    </div>
   </div>
 </section>
 
@@ -663,11 +668,21 @@ function showForm(name){
 document.querySelectorAll(".tabs button").forEach(function(b){ b.onclick = function(){ showForm(b.dataset.form); }; });
 document.querySelectorAll("[data-tab]").forEach(function(a){ a.addEventListener("click", function(){ showForm(a.dataset.tab); }); });
 document.querySelectorAll(".rail").forEach(function(r){
-  var t=r.querySelector(".track"),p=r.querySelector(".prev"),n=r.querySelector(".next");
-  function st(){var m=t.scrollWidth-t.clientWidth;p.hidden=t.scrollLeft<8;n.hidden=m<8||t.scrollLeft>m-8;}
-  var to=null,tm;function go(d){var c=t.children[0];var w=c.getBoundingClientRect().width+parseFloat(getComputedStyle(t).columnGap||0);var m=t.scrollWidth-t.clientWidth;var from=to===null?t.scrollLeft:to;to=Math.max(0,Math.min(m,Math.round(from/w+d)*w));t.scrollTo({left:to,behavior:"smooth"});clearTimeout(tm);tm=setTimeout(function(){to=null},700);}
+  var t=r.querySelector(".track"),p=r.querySelector(".prev"),n=r.querySelector(".next"),loop=r.classList.contains("bns");
+  var cnt=t.children.length,to=null,tm,idle;
+  function step(){return t.children[0].getBoundingClientRect().width+parseFloat(getComputedStyle(t).columnGap||0);}
+  if(loop){
+    var orig=[].slice.call(t.children);
+    [0,1].forEach(function(k){orig.forEach(function(c){var d=c.cloneNode(true);d.setAttribute("aria-hidden","true");d.tabIndex=-1;if(k)t.appendChild(d);else t.insertBefore(d,orig[0]);});});
+  }
+  function jump(x){t.style.scrollBehavior="auto";t.style.scrollSnapType="none";t.scrollLeft=x;void t.offsetWidth;t.style.scrollSnapType="";t.style.scrollBehavior="";}
+  function fix(){if(!loop)return;var set=cnt*step(),x=t.scrollLeft;if(x<set*0.5)jump(x+set);else if(x>=set*1.5)jump(x-set);}
+  function st(){if(loop)return;var m=t.scrollWidth-t.clientWidth;p.hidden=t.scrollLeft<8;n.hidden=m<8||t.scrollLeft>m-8;}
+  function go(d){var w=step(),m=t.scrollWidth-t.clientWidth;var from=to===null?t.scrollLeft:to;to=Math.max(0,Math.min(m,Math.round(from/w+d)*w));t.scrollTo({left:to,behavior:"smooth"});clearTimeout(tm);tm=setTimeout(function(){to=null},700);}
   p.addEventListener("click",function(){go(-1)});n.addEventListener("click",function(){go(1)});
-  t.addEventListener("scroll",st,{passive:true});window.addEventListener("resize",st);window.addEventListener("load",st);st();
+  t.addEventListener("scroll",function(){st();clearTimeout(idle);idle=setTimeout(fix,160);},{passive:true});
+  function init(){if(loop)jump(cnt*step());st();}
+  window.addEventListener("resize",init);window.addEventListener("load",init);init();
 });
 document.querySelectorAll("[data-pick]").forEach(function(a){
   a.addEventListener("click", function(){
