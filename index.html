@@ -532,6 +532,99 @@ footer .biz b{color:#fff;font-size:15px}
   .dock svg{width:22px;height:22px;fill:none;stroke:#0b1a3d;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
   .dock .go{flex-direction:row;height:46px;margin-left:8px;border-radius:8px;background:#0b1a3d;color:#fff;font-size:14.5px;font-weight:700}
 }
+
+/* v6 : 밝은 대문 + FCC 로고 + 고급스러운 마감 */
+:root{--gold:#a98a4f;--deep:#0b1a3d}
+html,body{overflow-x:clip}
+.strip{background:#07122c;font-size:12.5px;letter-spacing:.02em;padding:9px 16px;color:#c9cfdd}
+.strip b{color:#e3cf9f;font-weight:600}
+header{border-bottom-color:#e9ecf1}
+.head{height:80px}
+.logo{gap:11px;font-size:inherit;color:var(--deep);letter-spacing:0;flex:none}
+.logo .mk{width:42px;height:42px;flex:none;font-family:inherit;filter:drop-shadow(0 3px 8px rgba(7,18,44,.22))}
+.logo .wd{display:flex;flex-direction:column;line-height:1}
+.logo .wd b{font-size:23px;font-weight:800;letter-spacing:-.045em;color:var(--deep)}
+.logo .wd small{margin-top:5px;font-size:8.5px;font-weight:600;letter-spacing:.34em;color:var(--gold)}
+.srch{background:#fff;border:1px solid #dfe3ea;border-radius:6px;height:44px}
+.srch:focus-within{border-color:var(--deep)}
+.toplinks a{border:0;padding:7px 4px;margin-left:14px;font-weight:500;color:#4b5565}
+.toplinks a:hover{color:var(--deep)}
+.cats a{font-weight:500;color:#1c2333;padding:13px 13px}
+.cats a:hover{color:var(--deep);border-color:var(--gold)}
+.navrow .btn{border-radius:4px;height:38px;font-size:14px;font-weight:600;letter-spacing:.01em}
+.navrow .btn:hover{background:#16306b}
+.hero{padding:26px 0 4px}
+.bn2{height:480px;border-radius:6px;color:var(--deep)}
+.bn2 .pic::after{background:linear-gradient(90deg,var(--c) 0%,var(--c) 26%,transparent 58%)}
+.bn2 .pic img{object-position:100% 50%}
+.bn2.top .pic img{object-position:100% 6%}
+.bn2 .tx{padding-left:84px}
+.bn2 .ey{font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--gold);opacity:1}
+.bn2 .ey::before{background:var(--gold);opacity:1;height:1px}
+.bn2 h1,.bn2 h2{font-size:46px;font-weight:700;letter-spacing:-.045em;line-height:1.24;margin-top:20px}
+.bn2 .go,.bn2.lt .go{background:var(--deep);color:#fff;border-radius:4px;height:52px;padding:0 28px;font-size:15px;font-weight:600;letter-spacing:.01em;box-shadow:0 10px 24px rgba(11,26,61,.18)}
+.bns .bn2:not(.on){opacity:.42}
+.dots i{height:2px;width:22px;border-radius:0;background:#d9dde5}
+.dots i.on{width:44px;background:var(--deep)}
+.rail .nav{border-color:#e3e6ec;color:var(--deep);font-weight:400;box-shadow:0 6px 18px rgba(11,26,61,.10)}
+.rail .nav:hover{color:var(--gold);border-color:var(--gold)}
+.q{font-weight:500;color:#1c2333}
+.q img{border-radius:50%;border:1px solid #e6e9ef;background:#f6f7f9}
+.q:hover img{border-color:var(--gold);box-shadow:0 12px 26px rgba(11,26,61,.12)}
+.sec{padding:76px 0}
+.sec .hd{margin-bottom:32px}
+.sec .hd h2{font-size:31px;font-weight:700;letter-spacing:-.04em}
+.sec .hd::before{color:var(--gold);font-weight:600;letter-spacing:.24em;font-size:11.5px;margin-bottom:4px}
+.sc .ph,.lc .ph{border-radius:4px}
+.sc .ph i{border-radius:2px;font-size:11.5px;font-weight:600;letter-spacing:.02em}
+.lc .ph i{border-radius:2px}
+.sc b,.lc b{font-weight:700;margin-top:14px}
+.sc .cta{color:var(--deep);font-weight:600}
+.sc:hover b{color:var(--deep)}
+.sc:hover .cta{color:var(--gold)}
+.panel{border-radius:6px;border-color:#e6e9ef;background:#fff;box-shadow:0 14px 36px rgba(11,26,61,.06);padding:26px 26px 8px}
+.hows b{background:none;color:var(--gold);border:1px solid var(--gold);border-radius:2px;font-weight:600}
+.pair{border-radius:4px}
+.who,.hqbox,.node,.fact{border-radius:6px}
+.hqbox{background:linear-gradient(135deg,#0d2356,#07122c)}
+.hqbox .eyebrow{background:none;border:1px solid rgba(227,207,159,.6);color:#e3cf9f;border-radius:2px;font-weight:600;letter-spacing:.04em}
+.hqlist li::before{color:#e3cf9f}
+.btn{border-radius:4px;font-weight:600}
+.btn-blue{background:var(--deep);box-shadow:0 10px 24px rgba(11,26,61,.18)}
+.btn-blue:hover{background:#16306b}
+.eyebrow{border-radius:2px}
+footer .biz b{letter-spacing:.02em}
+@media (max-width:960px){
+  .bn2{height:420px}
+  .bn2 .tx{padding-left:48px}
+  .bn2 h1,.bn2 h2{font-size:35px}
+}
+@media (max-width:720px){
+  .head{height:62px}
+  .logo{gap:8px}
+  .logo .mk{width:34px;height:34px}
+  .logo .wd b{font-size:19px}
+  .logo .wd small{font-size:7px;margin-top:4px;letter-spacing:.28em}
+  .srch{height:38px}
+  .hero{padding:0}
+  .bns{padding:0;--pad:0px}
+  .bns .track{gap:0;padding:0}
+  .bn2{flex:0 0 100%;width:100%;height:auto;border-radius:0}
+  .bns .bn2:not(.on){opacity:1}
+  .bn2 .tx{padding:30px 24px 24px;min-height:212px}
+  .bn2 .pic{aspect-ratio:6/5}
+  .bn2 .pic img,.bn2.top .pic img{object-position:100% 50%}
+  .bn2 .pic::after{background:linear-gradient(180deg,var(--c) 0%,transparent 18%)}
+  .bn2 .ey{font-size:12px}
+  .bn2 h1,.bn2 h2{font-size:28px;margin-top:12px}
+  .bn2 .go,.bn2.lt .go{height:44px;padding:0 20px;font-size:14px;margin-top:20px}
+  .dots{margin-top:14px}
+  .sec{padding:48px 0}
+  .sec .hd{margin-bottom:20px}
+  .sec .hd h2{font-size:23px}
+  .panel{padding:20px 18px 4px}
+  .dock .go{border-radius:4px;font-weight:600}
+}
 </style>
 </head>
 <body>
@@ -541,7 +634,7 @@ footer .biz b{color:#fff;font-size:15px}
 <header>
   <div class="wrap">
     <div class="head">
-      <a href="#top" class="logo"><i></i>프차차</a>
+      <a href="#top" class="logo" aria-label="프차차 FCC 처음으로"><svg class="mk" viewBox="0 0 44 44" aria-hidden="true"><defs><linearGradient id="lg-navy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16306b"/><stop offset="1" stop-color="#07122c"/></linearGradient></defs><rect width="44" height="44" rx="10" fill="url(#lg-navy)"/><rect x="3.5" y="3.5" width="37" height="37" rx="7" fill="none" stroke="#c9a86a" stroke-opacity=".55" stroke-width=".8"/><text x="22.4" y="26.6" text-anchor="middle" font-size="13.4" font-weight="800" letter-spacing=".9" fill="#fff">FCC</text><path d="M14 31.5h16" stroke="#c9a86a" stroke-width="1.3" stroke-linecap="round"/></svg><span class="wd"><b>프차차</b><small>FRACHACHA</small></span></a>
       <form class="srch" role="search" autocomplete="off">
         <input type="text" list="srch-items" placeholder="어떤 상품이 필요하세요?" aria-label="필요한 상품 찾기">
         <button type="submit" aria-label="찾기"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
@@ -572,10 +665,10 @@ footer .biz b{color:#fff;font-size:15px}
   <div class="rail bns">
       <button type="button" class="nav prev" aria-label="이전">‹</button>
       <div class="track">
-        <a class="bn2" href="#apply" style="--c:#051839"><div class="tx"><span class="ey">프랜차이즈 전문 비교 · 구매 · 제휴 플랫폼</span><h1>장사에 필요한 모든 것,<br>프차차에서 한 번에</h1><span class="go">무료 비교견적 신청하기</span></div><div class="pic"><img src="images/hero-1.jpg" alt="조리대 위에 놓인 채소와 포장용기" width="1536" height="1024"></div></a>
-        <a class="bn2" href="#apply" data-pick="주방기기" style="--c:#151418"><div class="tx"><span class="ey">주방기기 · 집기 비교견적</span><h2>주방기기,<br>살까 빌릴까</h2><span class="go">구매·렌탈 조건 비교 상담</span></div><div class="pic"><img src="images/hero-2.jpg" alt="스테인리스 기기가 놓인 주방" width="1536" height="1024"></div></a>
-        <a class="bn2 lt" href="#apply" data-pick="인테리어" style="--c:#d4af8b"><div class="tx"><span class="ey">통신 · 렌탈 · 매장개설 통합 상담</span><h2>새 매장 준비를<br>한 번에</h2><span class="go">인터넷·CCTV·POS·인테리어 상담</span></div><div class="pic"><img src="images/hero-3.jpg" alt="새로 꾸민 카페 매장 안" width="1536" height="1024"></div></a>
-        <a class="bn2 top" href="#hq" style="--c:#0c142b"><div class="tx"><span class="ey">프랜차이즈 본사 전용</span><h2>구매팀을<br>프차차에 맡기세요</h2><span class="go">본사 무료 구매진단 신청하기</span></div><div class="pic"><img src="images/hero-4.jpg" alt="사무실 창가에 선 구매 담당자 모델" width="1536" height="1024"></div></a>
+        <a class="bn2" href="#apply" style="--c:#ece3e0"><div class="tx"><span class="ey">프랜차이즈 전문 비교 · 구매 · 제휴 플랫폼</span><h1>장사에 필요한 모든 것,<br>프차차에서 한 번에</h1><span class="go">무료 비교견적 신청하기</span></div><div class="pic"><img src="images/hero-1.jpg?v=2" alt="조리대 위에 놓인 채소와 포장용기" width="1536" height="1024"></div></a>
+        <a class="bn2" href="#apply" data-pick="주방기기" style="--c:#e4e4e6"><div class="tx"><span class="ey">주방기기 · 집기 비교견적</span><h2>주방기기,<br>살까 빌릴까</h2><span class="go">구매·렌탈 조건 비교 상담</span></div><div class="pic"><img src="images/hero-2.jpg?v=2" alt="햇살이 드는 밝은 업소용 주방" width="1536" height="1024"></div></a>
+        <a class="bn2 lt" href="#apply" data-pick="인테리어" style="--c:#ede3dc"><div class="tx"><span class="ey">통신 · 렌탈 · 매장개설 통합 상담</span><h2>새 매장 준비를<br>한 번에</h2><span class="go">인터넷·CCTV·POS·인테리어 상담</span></div><div class="pic"><img src="images/hero-3.jpg?v=2" alt="밝은 원목 카운터가 있는 새 카페 매장" width="1536" height="1024"></div></a>
+        <a class="bn2 top" href="#hq" style="--c:#eae7e8"><div class="tx"><span class="ey">프랜차이즈 본사 전용</span><h2>구매팀을<br>프차차에 맡기세요</h2><span class="go">본사 무료 구매진단 신청하기</span></div><div class="pic"><img src="images/hero-4.jpg?v=2" alt="밝은 사무실의 구매 담당자 모델" width="1536" height="1024"></div></a>
       </div>
       <button type="button" class="nav next" aria-label="다음">›</button>
   </div>
@@ -610,7 +703,7 @@ footer .biz b{color:#fff;font-size:15px}
       <div class="hd"><h2>분야별 서비스</h2><span>창업 준비부터 매장 운영까지 여섯 분야</span></div>
       <div class="scs">
         <a class="sc" id="s1" href="#apply" data-pick="포장·소모품"><span class="ph"><img src="images/ban-supply.jpg" alt="조리대 위의 채소와 포장용기" width="900" height="600" loading="lazy"><i>먼저 오픈</i></span><b>구매 · 유통</b><span class="it">식자재 · 포장용기 · 소모품 · 유니폼 · 세제 · 위생용품</span><span class="cta">비교견적 신청</span></a>
-        <a class="sc" id="s2" href="#apply" data-pick="주방기기"><span class="ph"><img src="images/ban-kitchen.jpg" alt="스테인리스 기기가 놓인 주방" width="900" height="600" loading="lazy"><i>먼저 오픈</i></span><b>주방기기 · 집기</b><span class="it">냉장고 · 조리기기 · 테이블 · 의자</span><span class="cta">비교견적 신청</span></a>
+        <a class="sc" id="s2" href="#apply" data-pick="주방기기"><span class="ph"><img src="images/ban-kitchen.jpg" alt="햇살이 드는 밝은 업소용 주방" width="900" height="600" loading="lazy"><i>먼저 오픈</i></span><b>주방기기 · 집기</b><span class="it">냉장고 · 조리기기 · 테이블 · 의자</span><span class="cta">비교견적 신청</span></a>
         <a class="sc" id="s3" href="#apply" data-pick="인터넷"><span class="ph"><img src="images/svc-tel.jpg" alt="계산대의 화면 기기와 주문 기기" width="900" height="600" loading="lazy"><i>먼저 오픈</i></span><b>통신 · 렌탈</b><span class="it">인터넷 · CCTV · POS · 키오스크 · 정수기</span><span class="cta">비교견적 신청</span></a>
         <a class="sc" id="s4" href="#apply" data-pick="인테리어"><span class="ph"><img src="images/ban-store.jpg" alt="새로 꾸민 카페 매장" width="900" height="600" loading="lazy"></span><b>매장개설</b><span class="it">인테리어 · 간판 · 철거 · 오픈청소</span><span class="cta">상담 신청</span></a>
         <a class="sc" id="s5" href="#apply" data-pick="매장운영"><span class="ph"><img src="images/svc-ops.jpg" alt="서류와 계산기가 놓인 매장 사무 책상" width="900" height="600" loading="lazy"></span><b>매장운영</b><span class="it">세무 · 노무 · 방역 · 시설 유지보수</span><span class="cta">상담 신청</span></a>
