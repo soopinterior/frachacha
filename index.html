@@ -518,6 +518,20 @@ footer .biz b{color:#fff;font-size:15px}
   .sec .hd h2{font-size:22px}
   .sc b,.lc b{font-size:15.5px}
 }
+
+/* v5 : 휴대폰 배너와 아래 메뉴 */
+@media (max-width:720px){
+  .bn2{height:auto;display:flex;flex-direction:column}
+  .bn2 .tx{height:auto;padding:28px 24px 22px;min-height:206px;justify-content:flex-start}
+  .bn2 .pic{position:relative;inset:auto;height:auto;aspect-ratio:3/2;order:2}
+  .bn2 .pic img,.bn2.top .pic img{object-position:100% 50%}
+  .bn2 .pic::after{background:linear-gradient(180deg,var(--c) 0%,transparent 22%)}
+  .bns .nav{display:none}
+  .dock{grid-template-columns:repeat(4,1fr) 2.1fr;gap:0;align-items:center;padding:6px 10px calc(6px + env(safe-area-inset-bottom));border-top:1px solid #e6e9ef;box-shadow:0 -6px 20px rgba(11,26,61,.06)}
+  .dock button,.dock a{height:50px;border:0;border-radius:0;background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11px;font-weight:600;color:#4b5565;letter-spacing:-.01em}
+  .dock svg{width:22px;height:22px;fill:none;stroke:#0b1a3d;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+  .dock .go{flex-direction:row;height:46px;margin-left:8px;border-radius:8px;background:#0b1a3d;color:#fff;font-size:14.5px;font-weight:700}
+}
 </style>
 </head>
 <body>
@@ -824,11 +838,13 @@ footer .biz b{color:#fff;font-size:15px}
 
 <a href="#apply" class="btn btn-blue float">무료 비교견적</a>
 
-<div class="dock">
-  <button type="button" data-contact="phone">전화</button>
-  <button type="button" data-contact="kakao" class="kk">카톡</button>
+<nav class="dock" aria-label="빠른 메뉴">
+  <a href="#top"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/></svg>홈</a>
+  <a href="#service"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>서비스</a>
+  <button type="button" data-contact="phone"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg>전화</button>
+  <button type="button" data-contact="kakao"><svg viewBox="0 0 24 24"><path d="M12 4c-4.7 0-8.5 3-8.5 6.8 0 2.4 1.5 4.500 3.800 5.700L6.500 20l3.700-2.500c.6.100 1.200.100 1.800.100 4.700 0 8.500-3 8.500-6.800S16.700 4 12 4z"/></svg>카톡</button>
   <a href="#apply" class="go">무료 견적 신청</a>
-</div>
+</nav>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true"><div><h3 id="m-title"></h3><p id="m-text"></p><button type="button" class="btn btn-blue" id="m-ok">확인</button></div></div>
 
