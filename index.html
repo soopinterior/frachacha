@@ -678,6 +678,62 @@ footer .biz b{letter-spacing:.02em}
   .labs .lc{flex-basis:62vw}
   .cats a{padding:12px 10px}
 }
+/* v11 : 분야별 페이지 */
+.cats a.cur{color:var(--deep);border-color:var(--gold);font-weight:700}
+.phero{position:relative;background:#f1f3f7;overflow:hidden}
+.phero .pic{position:absolute;right:0;top:0;bottom:0;width:62%}
+.phero .pic img{width:100%;height:100%;object-fit:cover;object-position:80% 50%}
+.phero .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#f1f3f7 0%,rgba(241,243,247,.9) 16%,rgba(241,243,247,.45) 36%,rgba(241,243,247,0) 60%)}
+.phero .wrap{position:relative;z-index:2;min-height:430px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-top:56px;padding-bottom:60px}
+.crumb{font-size:13px;color:#667085;margin-bottom:26px}
+.crumb a:hover{color:var(--deep)}
+.crumb b{color:var(--deep);font-weight:600}
+.phero .ey{font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--gold);padding-left:38px;position:relative}
+.phero .ey::before{content:"";position:absolute;left:0;top:50%;width:26px;height:1px;background:var(--gold)}
+.phero h1{margin-top:18px;font-size:44px;line-height:1.26;font-weight:700;letter-spacing:-.045em;color:var(--deep)}
+.phero .lead{margin-top:16px;max-width:440px;font-size:16.5px;line-height:1.7;color:#4b5565}
+.phero .btn{margin-top:30px;height:52px;font-size:15px}
+.phero .tag{display:inline-block;margin-left:10px;font-size:11.5px;font-weight:600;letter-spacing:.02em;color:var(--deep);border:1px solid var(--deep);border-radius:2px;padding:2px 8px;vertical-align:middle}
+.its{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.it2{border:1px solid #e6e9ef;border-radius:6px;padding:24px 24px 22px;background:#fff;transition:border-color .2s,box-shadow .2s}
+.it2:hover{border-color:var(--gold);box-shadow:0 12px 28px rgba(11,26,61,.07)}
+.it2 em{display:block;font-style:normal;font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--gold)}
+.it2 b{display:block;margin-top:10px;font-size:19px;font-weight:700;letter-spacing:-.02em;color:var(--deep)}
+.it2 span{display:block;margin-top:6px;font-size:14.5px;color:#667085}
+.infobox{border:1px solid #e6e9ef;border-left:2px solid var(--gold);border-radius:6px;padding:26px 28px;background:#fafbfc;font-size:16px;line-height:1.8;color:#344054}
+.infobox b{color:var(--deep)}
+.fit{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.fit li{background:#f5f7fa;border-radius:6px;padding:20px 22px;font-size:15.5px;font-weight:600;color:var(--deep)}
+.fit li::before{content:"✓";color:var(--gold);margin-right:9px;font-weight:800}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--deep)}
+.st{padding:24px 20px 6px 0}
+.st em{font-style:normal;font-size:13px;font-weight:600;letter-spacing:.1em;color:var(--gold)}
+.st b{display:block;margin-top:10px;font-size:18px;font-weight:700;color:var(--deep)}
+.st p{margin-top:6px;font-size:14.5px;color:#667085}
+.others{display:flex;flex-wrap:wrap;gap:10px}
+.others a{border:1px solid #dfe3ea;border-radius:4px;padding:11px 18px;font-size:15px;font-weight:500;color:var(--deep);transition:.2s}
+.others a:hover{border-color:var(--deep);background:var(--deep);color:#fff}
+.sub .sec .hd::before{content:attr(data-en)}
+@media (max-width:960px){
+  .phero h1{font-size:36px}
+  .its{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){
+  .phero{display:flex;flex-direction:column}
+  .phero .pic{position:relative;width:100%;height:230px;order:2}
+  .phero .pic::after{background:linear-gradient(180deg,#f1f3f7 0%,rgba(241,243,247,0) 30%)}
+  .phero .wrap{min-height:0;padding-top:26px;padding-bottom:26px}
+  .crumb{margin-bottom:18px}
+  .phero h1{font-size:29px;margin-top:12px}
+  .phero .lead{font-size:15px}
+  .phero .btn{margin-top:20px;height:46px}
+  .it2{padding:18px 16px}
+  .it2 b{font-size:16.5px}
+  .it2 span{font-size:13.5px}
+  .fit{grid-template-columns:1fr}
+  .infobox{padding:20px 18px;font-size:15px}
+}
 </style>
 </head>
 <body>
@@ -697,14 +753,14 @@ footer .biz b{letter-spacing:.02em}
     </div>
     <div class="navrow">
       <nav class="cats" aria-label="서비스 분야">
-        <a href="#s1">구매·유통</a>
-        <a href="#s2">주방기기·집기</a>
-        <a href="#s3">통신·렌탈</a>
-        <a href="#s4">매장개설</a>
-        <a href="#apply" data-pick="부동산·상권분석">부동산·상권분석</a>
-        <a href="#s5">매장운영</a>
-        <a href="#apply" data-pick="가맹 정보공개서">가맹 정보공개서</a>
-        <a href="#s6">광고·마케팅</a>
+        <a href="supply/">구매·유통</a>
+        <a href="kitchen/">주방기기·집기</a>
+        <a href="telecom/">통신·렌탈</a>
+        <a href="store/">매장개설</a>
+        <a href="sanggwon/">부동산·상권분석</a>
+        <a href="ops/">매장운영</a>
+        <a href="disclosure/">가맹 정보공개서</a>
+        <a href="marketing/">광고·마케팅</a>
         <a href="#how">이용방법</a>
         <a href="#lab">장사연구소</a>
       </nav>
@@ -721,9 +777,9 @@ footer .biz b{letter-spacing:.02em}
       <button type="button" class="nav prev" aria-label="이전">‹</button>
       <div class="track">
         <a class="bn2 top" href="#apply" style="--c:#eae7e8"><div class="tx"><span class="ey">프랜차이즈 전문 비교 · 구매 · 제휴 플랫폼</span><h1>장사에 필요한 모든 것,<br>프차차에서 한 번에</h1><span class="go">무료 비교견적 신청하기</span></div><div class="pic"><img src="images/hero-4.jpg?v=2" alt="밝은 사무실에서 웃고 있는 상담 담당자 모델" width="1536" height="1024"></div></a>
-        <a class="bn2" href="#apply" data-pick="식자재" style="--c:#ece3e0"><div class="tx"><span class="ey">구매 · 유통 비교견적</span><h2>식자재·포장용품,<br>한 번에 비교견적</h2><span class="go">구매·유통 비교견적 신청</span></div><div class="pic"><img src="images/hero-1.jpg?v=2" alt="조리대 위에 놓인 채소와 포장용기" width="1536" height="1024"></div></a>
-        <a class="bn2" href="#apply" data-pick="주방기기" style="--c:#e4e4e6"><div class="tx"><span class="ey">주방기기 · 집기 비교견적</span><h2>주방기기,<br>살까 빌릴까</h2><span class="go">구매·렌탈 조건 비교 상담</span></div><div class="pic"><img src="images/hero-2.jpg?v=2" alt="햇살이 드는 밝은 업소용 주방" width="1536" height="1024"></div></a>
-        <a class="bn2 lt" href="#apply" data-pick="인테리어" style="--c:#ede3dc"><div class="tx"><span class="ey">통신 · 렌탈 · 매장개설 통합 상담</span><h2>새 매장 준비를<br>한 번에</h2><span class="go">인터넷·CCTV·POS·인테리어 상담</span></div><div class="pic"><img src="images/hero-3.jpg?v=2" alt="밝은 원목 카운터가 있는 새 카페 매장"  width="1536" height="1024"></div></a>
+        <a class="bn2" href="supply/" style="--c:#ece3e0"><div class="tx"><span class="ey">구매 · 유통 비교견적</span><h2>식자재·포장용품,<br>한 번에 비교견적</h2><span class="go">구매·유통 자세히 보기</span></div><div class="pic"><img src="images/hero-1.jpg?v=2" alt="조리대 위에 놓인 채소와 포장용기" width="1536" height="1024"></div></a>
+        <a class="bn2" href="kitchen/" style="--c:#e4e4e6"><div class="tx"><span class="ey">주방기기 · 집기 비교견적</span><h2>주방기기,<br>살까 빌릴까</h2><span class="go">주방기기·집기 자세히 보기</span></div><div class="pic"><img src="images/hero-2.jpg?v=2" alt="햇살이 드는 밝은 업소용 주방" width="1536" height="1024"></div></a>
+        <a class="bn2 lt" href="store/" style="--c:#ede3dc"><div class="tx"><span class="ey">통신 · 렌탈 · 매장개설 통합 상담</span><h2>새 매장 준비를<br>한 번에</h2><span class="go">매장개설 자세히 보기</span></div><div class="pic"><img src="images/hero-3.jpg?v=2" alt="밝은 원목 카운터가 있는 새 카페 매장"  width="1536" height="1024"></div></a>
       </div>
       <button type="button" class="nav next" aria-label="다음">›</button>
   </div>
@@ -757,12 +813,12 @@ footer .biz b{letter-spacing:.02em}
     <div class="main">
       <div class="hd"><h2>분야별 서비스</h2><span>창업 준비부터 매장 운영까지 여섯 분야</span></div>
       <div class="scs">
-        <a class="sc" id="s1" href="#apply" data-pick="포장·소모품"><span class="ph"><img src="images/ban-supply.jpg" alt="조리대 위의 채소와 포장용기" width="900" height="600" loading="lazy"><i>먼저 오픈</i></span><b>구매 · 유통</b><span class="it">식자재 · 포장용기 · 소모품 · 유니폼 · 세제 · 위생용품</span><span class="cta">비교견적 신청</span></a>
-        <a class="sc" id="s2" href="#apply" data-pick="주방기기"><span class="ph"><img src="images/ban-kitchen.jpg" alt="햇살이 드는 밝은 업소용 주방" width="900" height="600" loading="lazy"><i>먼저 오픈</i></span><b>주방기기 · 집기</b><span class="it">냉장고 · 조리기기 · 테이블 · 의자</span><span class="cta">비교견적 신청</span></a>
-        <a class="sc" id="s3" href="#apply" data-pick="인터넷"><span class="ph"><img src="images/svc-tel.jpg" alt="계산대의 화면 기기와 주문 기기" width="900" height="600" loading="lazy"><i>먼저 오픈</i></span><b>통신 · 렌탈</b><span class="it">인터넷 · CCTV · POS · 키오스크 · 정수기</span><span class="cta">비교견적 신청</span></a>
-        <a class="sc" id="s4" href="#apply" data-pick="인테리어"><span class="ph"><img src="images/ban-store.jpg" alt="새로 꾸민 카페 매장" width="900" height="600" loading="lazy"></span><b>매장개설</b><span class="it">부동산 · 상권분석 · 인테리어 · 간판 · 철거 · 오픈청소</span><span class="cta">상담 신청</span></a>
-        <a class="sc" id="s5" href="#apply" data-pick="매장운영"><span class="ph"><img src="images/svc-ops.jpg" alt="서류와 계산기가 놓인 매장 사무 책상" width="900" height="600" loading="lazy"></span><b>매장운영</b><span class="it">세무 · 노무 · 가맹 정보공개서 · 방역 · 시설 유지보수</span><span class="cta">상담 신청</span></a>
-        <a class="sc" id="s6" href="#apply" data-pick="광고·마케팅"><span class="ph"><img src="images/svc-ad.jpg" alt="입간판과 메뉴판, 홍보물" width="900" height="600" loading="lazy"></span><b>광고 · 마케팅</b><span class="it">온라인 광고 · SNS · 메뉴판 · 홍보물</span><span class="cta">상담 신청</span></a>
+        <a class="sc" id="s1" href="supply/"><span class="ph"><img src="images/ban-supply.jpg" alt="조리대 위의 채소와 포장용기" width="900" height="600" loading="lazy"><i>먼저 오픈</i></span><b>구매 · 유통</b><span class="it">식자재 · 포장용기 · 소모품 · 유니폼 · 세제 · 위생용품</span><span class="cta">자세히 보기</span></a>
+        <a class="sc" id="s2" href="kitchen/"><span class="ph"><img src="images/ban-kitchen.jpg" alt="햇살이 드는 밝은 업소용 주방" width="900" height="600" loading="lazy"><i>먼저 오픈</i></span><b>주방기기 · 집기</b><span class="it">냉장고 · 조리기기 · 테이블 · 의자</span><span class="cta">자세히 보기</span></a>
+        <a class="sc" id="s3" href="telecom/"><span class="ph"><img src="images/svc-tel.jpg" alt="계산대의 화면 기기와 주문 기기" width="900" height="600" loading="lazy"><i>먼저 오픈</i></span><b>통신 · 렌탈</b><span class="it">인터넷 · CCTV · POS · 키오스크 · 정수기</span><span class="cta">자세히 보기</span></a>
+        <a class="sc" id="s4" href="store/"><span class="ph"><img src="images/ban-store.jpg" alt="새로 꾸민 카페 매장" width="900" height="600" loading="lazy"></span><b>매장개설</b><span class="it">부동산 · 상권분석 · 인테리어 · 간판 · 철거 · 오픈청소</span><span class="cta">자세히 보기</span></a>
+        <a class="sc" id="s5" href="ops/"><span class="ph"><img src="images/svc-ops.jpg" alt="서류와 계산기가 놓인 매장 사무 책상" width="900" height="600" loading="lazy"></span><b>매장운영</b><span class="it">세무 · 노무 · 가맹 정보공개서 · 방역 · 시설 유지보수</span><span class="cta">자세히 보기</span></a>
+        <a class="sc" id="s6" href="marketing/"><span class="ph"><img src="images/svc-ad.jpg" alt="입간판과 메뉴판, 홍보물" width="900" height="600" loading="lazy"></span><b>광고 · 마케팅</b><span class="it">온라인 광고 · SNS · 메뉴판 · 홍보물</span><span class="cta">자세히 보기</span></a>
       </div>
       <p class="note">※ 포장·소모품, 유니폼, 통신·렌탈, 주방기기부터 먼저 열고 식자재 등으로 넓혀 갑니다. 상담 가능한 품목은 제휴 진행에 따라 달라질 수 있습니다.</p>
     </div>
@@ -1100,7 +1156,7 @@ document.querySelectorAll(".formbox form").forEach(function(f){
 (function(){
   if(!("IntersectionObserver" in window))return;
   if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-  var sel=".quick .q,.sec .hd,.sc,.lc,.sec .note,.panel,.pair,.who,.hqbox,.node,.fact,.rd,#apply .wrap>*,footer .wrap>*";
+  var sel=".quick .q,.sec .hd,.it2,.st,.fit li,.others a,.sc,.lc,.sec .note,.panel,.pair,.who,.hqbox,.node,.fact,.rd,#apply .wrap>*,footer .wrap>*";
   var els=[].slice.call(document.querySelectorAll(sel)).filter(function(e){return !e.closest(".bns")&&!(e.parentElement&&e.parentElement.closest(".rv-skip"));});
   var vh=window.innerHeight;
   var io=new IntersectionObserver(function(list){
