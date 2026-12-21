@@ -644,6 +644,24 @@ footer .biz b{letter-spacing:.02em}
 @media (prefers-reduced-motion:reduce){
   .bns .track,.bn2 .pic img,.bn2 .ey,.bn2 h1,.bn2 h2,.bn2 .go,.bn2 .ey::before{transition:none!important;transform:none!important;opacity:1!important}
 }
+/* v8 : 본사 전용 칸 - 왼쪽에서 오른쪽으로 번지는 밝은 색 */
+.hqbox{position:relative;display:block;background:#eef2f7;color:#0b1a3d;min-height:460px;border:1px solid #e3e8f0}
+.hqbox img{position:absolute;right:0;top:0;width:58%;height:100%;object-position:62% 22%}
+.hqbox::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#eef2f7 0%,#eef2f7 42%,rgba(238,242,247,.88) 51%,rgba(238,242,247,.45) 60%,rgba(238,242,247,0) 74%)}
+.hqbox .t{position:relative;z-index:2;max-width:57%;padding:52px 0 52px 52px}
+.hqbox h2{color:#0b1a3d;font-weight:700;letter-spacing:-.04em}
+.hqbox p.lead{color:#4b5565}
+.hqbox .eyebrow{border-color:var(--gold);color:var(--gold)}
+.hqlist li{background:rgba(255,255,255,.82);border:1px solid #e1e6ee;color:#0b1a3d;font-weight:500;backdrop-filter:blur(4px)}
+.hqlist li::before{color:var(--gold)}
+.hqbox .btn-sun{background:#0b1a3d;color:#fff;box-shadow:0 10px 24px rgba(11,26,61,.18)}
+.hqbox .btn-sun:hover{background:#16306b;filter:none}
+@media (max-width:720px){
+  .hqbox{min-height:0;display:flex;flex-direction:column}
+  .hqbox img{position:relative;width:100%;height:250px;order:-1;object-position:60% 18%}
+  .hqbox::after{inset:0 0 auto 0;height:250px;background:linear-gradient(180deg,rgba(238,242,247,0) 55%,#eef2f7 100%)}
+  .hqbox .t{max-width:none;padding:22px 22px 30px}
+}
 </style>
 </head>
 <body>
