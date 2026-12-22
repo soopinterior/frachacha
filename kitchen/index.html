@@ -1032,6 +1032,20 @@ document.querySelectorAll("[data-pick]").forEach(function(a){
   });
 });
 
+/* "무료 견적" 버튼 : 신청서 칸이 바로 보이도록 내려가기 */
+function toForm(){
+  var box = document.querySelector(".formbox"); if(!box) return;
+  var hd = document.querySelector("header"), off = (hd ? hd.getBoundingClientRect().height : 0) + 12;
+  function y(){ return Math.max(0, Math.round(box.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop) - off)); }
+  var want = y();
+  try { window.scrollTo({ top: want, behavior: "smooth" }); } catch(e){ window.scrollTo(0, want); }
+  setTimeout(function(){ var now = y(); if(Math.abs((window.pageYOffset || document.documentElement.scrollTop) - now) > 40){ document.documentElement.style.scrollBehavior = "auto"; window.scrollTo(0, now); document.documentElement.style.scrollBehavior = ""; } }, 900);
+}
+document.querySelectorAll('a[href="#apply"]').forEach(function(a){
+  a.addEventListener("click", function(e){ e.preventDefault(); if(history.replaceState) history.replaceState(null, "", "#apply"); toForm(); });
+});
+if(location.hash === "#apply") window.addEventListener("load", function(){ setTimeout(toForm, 300); });
+
 document.querySelectorAll("[data-contact]").forEach(function(b){
   b.onclick = function(){
     var k = b.dataset.contact;
