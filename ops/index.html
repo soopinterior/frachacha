@@ -1239,7 +1239,7 @@ document.querySelectorAll(".rail:not(.bns)").forEach(function(r){
   t.addEventListener("dragstart",function(e){e.preventDefault();});
   var calm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
   function stop(){clearInterval(auto);}
-  function restart(){stop();if(!calm)auto=setInterval(function(){if(!document.hidden)go(1);},2000);}
+  function restart(){stop();if(!calm)auto=setInterval(function(){if(!document.hidden)go(1);},4000);}
   r.addEventListener("mouseenter",stop);r.addEventListener("mouseleave",restart);
   function init(){place(false);paint();}
   window.addEventListener("resize",init);window.addEventListener("load",init);init();restart();
