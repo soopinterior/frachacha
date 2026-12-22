@@ -841,6 +841,121 @@ footer p{font-size:14.5px}
   .st b{font-size:18px}
   .others a{font-size:15.5px}
 }
+/* v13 : 둥근 대문, 가운데 제목, 사진 위 이름표, 남색 띠, 옆 색인 */
+.btn,.bn2 .go,.bn2.lt .go,.navrow .btn,.dock .go{border-radius:99px}
+.bn2{height:540px;border-radius:0 150px 0 150px}
+.bn2 .tx{padding-left:96px}
+.dots{gap:0;margin:22px auto 0;max-width:760px;padding:0 24px}
+.dots i,.dots i.on{flex:1;width:auto;height:auto;background:none;border-radius:0;font-style:normal;font-size:14.5px;font-weight:600;letter-spacing:-.01em;color:#a3abba;padding-top:12px;border-top:2px solid #e3e7ee;text-align:left;transition:color .5s,border-color .5s}
+.dots i.on{color:var(--deep);border-top-color:var(--deep);font-weight:800}
+.dots i:nth-child(1)::after{content:"프차차"}
+.dots i:nth-child(2)::after{content:"구매 · 유통"}
+.dots i:nth-child(3)::after{content:"주방기기"}
+.dots i:nth-child(4)::after{content:"매장개설"}
+.q img{box-shadow:0 8px 20px rgba(11,26,61,.07)}
+.sec{position:relative;overflow:hidden}
+.sec>.wrap{position:relative;z-index:1}
+.sec .hd::before{font-size:21px;font-weight:600;letter-spacing:0;text-transform:none;margin-bottom:10px}
+#service .main>.hd::before{content:"Our Services"}
+#why .wrap>.hd::before{content:"Why Frachacha"}
+#lab .wrap>.hd::before{content:"Insight"}
+#deal .wrap>.hd::before{content:"How It Works"}
+#road .wrap>.hd::before{content:"Roadmap"}
+.sub .sec .hd::before{text-transform:capitalize}
+.sec .wrap>.hd{justify-content:center;text-align:center;margin-bottom:48px}
+.sec .wrap>.hd span{flex:0 0 100%}
+#service::after,#lab::after{position:absolute;left:-10px;bottom:-34px;z-index:0;font-size:190px;font-weight:900;line-height:1;letter-spacing:.02em;color:#f4f5f8;white-space:nowrap;pointer-events:none}
+#service::after{content:"TOTAL SOLUTION"}
+#lab::after{content:"INSIGHT"}
+#service{padding-bottom:150px}
+#lab{padding-bottom:140px}
+.sc{display:grid;grid-template-columns:1fr}
+.sc .ph{grid-area:1/1;aspect-ratio:1/1;border-radius:22px;box-shadow:0 16px 36px rgba(11,26,61,.1)}
+.sc .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,18,44,0) 45%,rgba(7,18,44,.72) 100%)}
+.sc b{grid-area:1/1;align-self:end;position:relative;z-index:2;margin:0;padding:0 20px 18px;color:#fff;font-size:22px}
+.sc:hover b{color:#fff}
+.sc .ph i{z-index:2;border-radius:99px;left:14px;top:14px;padding:4px 11px}
+.sc .it{margin-top:14px;padding:0 4px}
+.sc .cta{padding:0 4px}
+.lc .ph{border-radius:18px}
+.panel{border-radius:24px}
+.hows b{border-radius:99px}
+.pair{border-radius:16px;padding:20px 22px}
+.pair .p::before,.pair .s::before{border-radius:99px;padding:3px 10px}
+.who,.hqbox{border-radius:28px}
+.hqbox .eyebrow{border-radius:99px;padding:5px 14px}
+.hqlist li{border-radius:14px}
+.node{border-radius:22px;padding:30px 22px}
+.node.me{box-shadow:0 18px 40px rgba(11,26,61,.14)}
+.fact{border-radius:18px;padding:22px 26px}
+#road{background:#07122c;background-image:radial-gradient(900px 420px at 85% 0%,rgba(40,84,180,.38),transparent 70%),radial-gradient(700px 380px at 5% 100%,rgba(169,138,79,.2),transparent 70%),repeating-linear-gradient(115deg,rgba(255,255,255,.035) 0 1px,transparent 1px 90px);border-top:0;padding:104px 0 112px}
+#road .hd h2{color:#fff}
+#road .hd span{color:#b9c2d6}
+#road .hd::before{color:#e3cf9f}
+.road{margin-top:64px}
+.road::before{background:rgba(255,255,255,.16);height:1px;top:32px}
+.rd i,.rd.on i{width:64px;height:64px;font-size:22px;border:0;background:rgba(255,255,255,.1);color:#fff;backdrop-filter:blur(4px)}
+.rd.on i{background:var(--gold)}
+.rd h3{color:#fff;font-size:25px;margin-top:22px;letter-spacing:-.03em}
+.rd p{color:#b9c2d6;font-size:16px}
+.rd .now{background:#e3cf9f;color:#07122c;border-radius:99px;padding:4px 12px;margin-top:12px}
+#road + .sec{border-top:0}
+#apply .side .eyebrow{background:none;border:0;padding:0;font-size:46px;font-weight:900;letter-spacing:.01em;line-height:1;color:var(--gold)}
+#apply .side h2{font-size:36px;margin-top:18px}
+.formbox{border-radius:30px;box-shadow:0 30px 70px rgba(11,26,61,.12)}
+.phero{border-radius:0 0 0 150px}
+.it2,.infobox{border-radius:20px}
+.fit li{border-radius:16px}
+.others a{border-radius:99px;padding:12px 22px}
+.fabs{position:fixed;right:28px;bottom:98px;z-index:40;display:flex;flex-direction:column;gap:12px}
+.fabs button{width:50px;height:50px;border-radius:50%;background:#fff;border:1px solid #e3e7ee;box-shadow:0 8px 22px rgba(11,26,61,.14);display:grid;place-items:center;color:var(--deep);cursor:pointer;transition:transform .2s,box-shadow .2s}
+.fabs button:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(11,26,61,.2)}
+.fabs svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fabs .tp{background:var(--deep);border-color:var(--deep);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.04em}
+.snav{position:fixed;left:26px;top:50%;transform:translateY(-50%);z-index:30;display:none;flex-direction:column;border-left:1px solid #d9dde5}
+.snav a{padding:7px 0 7px 14px;margin-left:-2px;border-left:3px solid transparent;font-size:13px;font-weight:500;color:#a3abba;transition:color .3s,border-color .3s}
+.snav a:hover{color:var(--deep)}
+.snav a.on{color:var(--deep);font-weight:800;border-left-color:var(--deep)}
+.snav.dk a{color:rgba(255,255,255,.5)}
+.snav.dk a.on{color:#fff;border-left-color:#e3cf9f}
+@media (min-width:1400px){.snav{display:flex}}
+@media (min-width:961px){
+  .scs{gap:30px 22px;padding-bottom:36px}
+  .scs .sc:nth-child(3n+2){margin-top:36px;margin-bottom:-36px}
+}
+@media (max-width:960px){
+  .bn2{height:440px;border-radius:0 100px 0 100px}
+  .bn2 .tx{padding-left:60px}
+  #service::after,#lab::after{font-size:120px}
+}
+@media (max-width:720px){
+  .bn2{height:auto;border-radius:0}
+  .bn2 .tx{padding-left:24px}
+  .dots{padding:0 18px;margin-top:16px}
+  .dots i,.dots i.on{font-size:12.5px;padding-top:9px}
+  .sec .hd::before{font-size:17px;margin-bottom:6px}
+  .sec .wrap>.hd{margin-bottom:28px}
+  #service::after,#lab::after{font-size:72px;bottom:-12px}
+  #service{padding-bottom:84px}
+  #lab{padding-bottom:80px}
+  .sc .ph{border-radius:16px}
+  .sc b{font-size:18px;padding:0 14px 12px}
+  .who,.hqbox{border-radius:20px}
+  #road{padding:64px 0 68px}
+  .road{margin-top:36px}
+  .rd i,.rd.on i{width:52px;height:52px;font-size:19px}
+  .road::before{top:26px}
+  .rd h3{font-size:19px;margin-top:14px}
+  .rd p{font-size:14.5px}
+  #apply .side .eyebrow{font-size:34px}
+  #apply .side h2{font-size:27px}
+  .formbox{border-radius:22px}
+  .phero{border-radius:0 0 0 56px}
+  .fabs{display:none}
+  .tabs button{font-size:14.5px;letter-spacing:-.03em;white-space:nowrap}
+}
+.snav{transition:opacity .4s}
+.snav.t0{opacity:0;pointer-events:none}
 </style>
 </head>
 <body class="sub">
@@ -1139,6 +1254,30 @@ document.querySelectorAll("[data-pick]").forEach(function(a){
   });
 });
 
+/* 떠 있는 둥근 버튼(전화·카톡·맨 위)과 옆 색인 */
+(function(){
+  var ph='<svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg>';
+  var kk='<svg viewBox="0 0 24 24"><path d="M12 4c-4.7 0-8.5 3-8.5 6.8 0 2.4 1.5 4.5 3.8 5.7L6.5 20l3.7-2.5c.6.1 1.2.1 1.8.1 4.7 0 8.5-3 8.5-6.8S16.7 4 12 4z"/></svg>';
+  var f=document.createElement("div"); f.className="fabs";
+  f.innerHTML='<button type="button" data-contact="phone" aria-label="전화 상담" title="전화 상담">'+ph+'</button><button type="button" data-contact="kakao" aria-label="카카오톡 상담" title="카카오톡 상담">'+kk+'</button><button type="button" class="tp" aria-label="맨 위로">TOP</button>';
+  document.body.appendChild(f);
+  f.querySelector(".tp").addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});
+  var list=[["top","메인"],["service","서비스"],["why","왜 프차차"],["lab","장사연구소"],["deal","거래 방식"],["road","가는 길"],["apply","견적 신청"]];
+  if(!document.getElementById("road")||!document.getElementById("service")) return;
+  var n=document.createElement("nav"); n.className="snav"; n.setAttribute("aria-label","구역 바로가기");
+  list.forEach(function(x){ if(!document.getElementById(x[0])) return; var a=document.createElement("a"); a.href="#"+x[0]; a.textContent=x[1]; a.setAttribute("data-s",x[0]); n.appendChild(a); });
+  document.body.appendChild(n);
+  var as=[].slice.call(n.querySelectorAll("a")), tick=false;
+  function mark(){
+    tick=false; var mid=window.innerHeight*0.45, cur=as[0];
+    as.forEach(function(a){ var e=document.getElementById(a.getAttribute("data-s")); if(e&&e.getBoundingClientRect().top<=mid) cur=a; });
+    as.forEach(function(a){ a.classList.toggle("on",a===cur); });
+    n.classList.toggle("dk",cur.getAttribute("data-s")==="road");
+    n.classList.toggle("t0",cur===as[0]);
+  }
+  window.addEventListener("scroll",function(){ if(!tick){ tick=true; requestAnimationFrame(mark); } },{passive:true});
+  mark();
+})();
 /* "무료 견적" 버튼 : 신청서 칸이 바로 보이도록 내려가기 */
 function toForm(){
   var box = document.querySelector(".formbox"); if(!box) return;
