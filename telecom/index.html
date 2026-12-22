@@ -1037,7 +1037,7 @@ document.querySelectorAll("[data-contact]").forEach(function(b){
   b.onclick = function(){
     var k = b.dataset.contact;
     if(k === "phone"){ if(CONFIG.phone) location.href = "tel:" + CONFIG.phone.replace(/[^0-9+]/g, ""); else say("전화 상담 준비 중", "상담 전화번호가 곧 등록됩니다. 아래 신청서를 남겨 주시면 먼저 연락드리겠습니다."); }
-    else { if(CONFIG.kakao) window.open(CONFIG.kakao, "_blank", "noopener"); else say("카카오톡 상담 준비 중", "카카오톡 채널이 곧 열립니다. 아래 신청서를 남겨 주시면 먼저 연락드리겠습니다."); }
+    else { if(CONFIG.kakao){ var w = null; try { w = window.open(CONFIG.kakao, "_blank"); } catch(e){} if(w) { try { w.opener = null; } catch(e){} } else location.href = CONFIG.kakao; } else say("카카오톡 상담 준비 중", "카카오톡 채널이 곧 열립니다. 아래 신청서를 남겨 주시면 먼저 연락드리겠습니다."); }
   };
 });
 
