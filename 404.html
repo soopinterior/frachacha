@@ -1163,6 +1163,82 @@ footer .copy{margin-top:22px;font-size:12px;letter-spacing:.1em;color:#5a6374}
   .sec:has(.steps) .st b{font-size:18.5px}
   .others{justify-content:flex-start}
 }
+/* v17 : 대형 업체 구성 - 전체 메뉴 펼침, 핵심 요약 띠, 자주 묻는 질문 */
+.allbtn{flex:none;display:inline-flex;align-items:center;gap:10px;height:40px;margin:0 14px 8px 0;padding:0 18px 0 14px;border:1px solid #e3ddd0;border-radius:99px;background:#fff;color:var(--deep);font:inherit;font-size:14.5px;font-weight:700;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+.allbtn i{position:relative;width:16px;height:2px;background:currentColor;border-radius:2px;transition:background .3s}
+.allbtn i::before,.allbtn i::after{content:"";position:absolute;left:0;width:16px;height:2px;background:currentColor;border-radius:2px;transition:transform .35s}
+.allbtn i::before{top:-5px}.allbtn i::after{top:5px}
+.allbtn:hover,.allbtn[aria-expanded=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
+.allbtn[aria-expanded=true] i{background:transparent}
+.allbtn[aria-expanded=true] i::before{transform:translateY(5px) rotate(45deg)}
+.allbtn[aria-expanded=true] i::after{transform:translateY(-5px) rotate(-45deg)}
+.cats a{padding:14px 11px;font-size:15px}
+@media (min-width:961px){.cats a[href*="#"]{display:none}}
+.mega{position:absolute;left:0;right:0;top:100%;background:#fff;border-top:1px solid #ece7dd;box-shadow:0 40px 60px -30px rgba(11,26,61,.28);max-height:calc(100vh - 120px);overflow:auto;animation:mgin .38s cubic-bezier(.2,.7,.2,1)}
+.mega[hidden]{display:none}
+@keyframes mgin{from{transform:translateY(-12px)}to{transform:none}}
+.mega .wrap{padding-top:34px;padding-bottom:30px}
+.mgh{display:flex;align-items:baseline;gap:16px;padding-bottom:22px;border-bottom:1px solid #ece7dd}
+.mgh b{font-size:24px;font-weight:800;letter-spacing:-.03em;color:var(--deep)}
+.mgh span{font-size:14.5px;color:#6b7482}
+.mgx{margin-left:auto;font:inherit;font-size:13.5px;font-weight:600;color:#6b7482;background:none;border:0;cursor:pointer;padding:6px 0}
+.mgx:hover{color:var(--deep)}
+.mgg{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.mg{display:block;padding:26px 22px 24px;border-bottom:1px solid #f1ede4;border-right:1px solid #f1ede4;transition:background .3s}
+.mg:nth-child(4n){border-right:0}
+.mg:hover{background:var(--ivory)}
+.mg em{display:block;font-style:normal;font-size:12px;font-weight:600;letter-spacing:.24em;color:var(--gold)}
+.mg b{display:block;margin-top:8px;font-size:19px;font-weight:800;letter-spacing:-.03em;color:var(--deep)}
+.mg ul{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 12px;min-height:44px}
+.mg li{font-size:14px;color:#5b6472}
+.mg span{display:inline-block;margin-top:14px;font-size:13px;font-weight:600;color:var(--gold);opacity:0;transform:translateX(-6px);transition:opacity .3s,transform .3s}
+.mg:hover span{opacity:1;transform:none}
+.mgf{display:flex;flex-wrap:wrap;align-items:center;gap:8px 26px;padding-top:22px}
+.mgf a{font-size:14.5px;font-weight:600;color:#3f4856}
+.mgf a:hover{color:var(--deep)}
+.mgf .go{margin-left:auto;height:42px;display:inline-flex;align-items:center;padding:0 24px;border-radius:99px;background:var(--deep);color:#fff}
+.mgf .go:hover{color:#fff;background:#16306b}
+.kfacts{background:#fff;border-bottom:1px solid #ece7dd}
+.kfacts .wrap{display:grid;grid-template-columns:repeat(4,1fr);width:100%}
+.kfacts .wrap>div{padding:38px 12px 36px;text-align:center;border-left:1px solid #ece7dd}
+.kfacts .wrap>div:first-child{border-left:0}
+.kfacts b{display:block;font-size:50px;font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--deep)}
+.kfacts b small{margin-left:4px;font-size:18px;font-weight:700;letter-spacing:-.02em;color:var(--gold)}
+.kfacts span{display:block;margin-top:14px;font-size:15px;color:#5b6472}
+.faq{max-width:900px;margin:0 auto;border-top:2px solid var(--deep)}
+.faq details{border-bottom:1px solid #e6e1d6}
+.faq summary{display:flex;align-items:center;gap:18px;padding:26px 8px;font-size:19.5px;font-weight:700;letter-spacing:-.02em;color:var(--deep);cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary em{flex:none;font-style:normal;font-size:20px;font-weight:800;color:var(--gold)}
+.faq summary i{position:relative;flex:none;width:16px;height:16px;margin-left:auto}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:0;top:7px;width:16px;height:2px;background:var(--deep);transition:transform .35s}
+.faq summary i::after{transform:rotate(90deg)}
+.faq details[open] summary i::after{transform:rotate(0)}
+.faq summary:hover{color:#16306b}
+.faq p{margin:0;padding:0 8px 28px 46px;font-size:16.5px;line-height:1.8;color:#4b5565}
+@media (max-width:1180px){.allbtn span{display:none}.allbtn{padding:0 12px;margin-right:8px}}
+@media (max-width:960px){
+  .mgg{grid-template-columns:repeat(2,1fr)}
+  .mg:nth-child(4n){border-right:1px solid #f1ede4}.mg:nth-child(2n){border-right:0}
+  .mg span{display:none}
+}
+@media (max-width:720px){
+  .allbtn{height:36px;margin:0 6px 6px 0;padding:0 10px}
+  .cats a{padding:11px 10px;font-size:15px}
+  .mega{max-height:calc(100vh - 170px)}
+  .mega .wrap{padding-top:20px;padding-bottom:22px}
+  .mgh b{font-size:20px}.mgh span{display:none}
+  .mg{padding:18px 14px 16px}.mg b{font-size:16.5px}.mg li{font-size:13px}.mg ul{min-height:0}
+  .mgf{gap:10px 18px}.mgf .go{margin-left:0;width:100%;justify-content:center}
+  .kfacts .wrap{grid-template-columns:repeat(2,1fr)}
+  .kfacts .wrap>div{padding:24px 8px;border-top:1px solid #ece7dd}
+  .kfacts .wrap>div:nth-child(-n+2){border-top:0}
+  .kfacts .wrap>div:nth-child(odd){border-left:0}
+  .kfacts b{font-size:36px}.kfacts b small{font-size:15px}
+  .kfacts span{font-size:13.5px;margin-top:10px}
+  .faq summary{padding:20px 2px;font-size:16.5px;gap:12px}
+  .faq p{padding:0 2px 22px 30px;font-size:15px}
+}
 </style>
 </head>
 <body>
@@ -1181,6 +1257,7 @@ footer .copy{margin-top:22px;font-size:12px;letter-spacing:.1em;color:#5a6374}
       <div class="toplinks"><a href="/#hq">본사 전용</a><a href="/#apply" data-tab="partner">제휴·입점</a></div>
     </div>
     <div class="navrow">
+      <button type="button" class="allbtn" aria-expanded="false" aria-controls="mega"><i></i><span>전체 메뉴</span></button>
       <nav class="cats" aria-label="서비스 분야">
         <a href="/supply/">구매·유통</a>
         <a href="/kitchen/">주방기기·집기</a>
@@ -1196,6 +1273,13 @@ footer .copy{margin-top:22px;font-size:12px;letter-spacing:.1em;color:#5a6374}
       <a href="/#apply" class="btn btn-blue">견적 신청하기</a>
     </div>
   </div>
+<div class="mega" id="mega" hidden>
+  <div class="wrap">
+    <div class="mgh"><b>전체 서비스</b><span>필요한 분야를 골라 보세요</span><button type="button" class="mgx" aria-label="전체 메뉴 닫기">닫기 ✕</button></div>
+    <div class="mgg"><a href="/supply/" class="mg"><em>01</em><b>구매·유통</b><ul><li>식자재</li><li>포장용기</li><li>소모품</li><li>유니폼</li><li>세제</li><li>위생용품</li></ul><span>자세히 보기 →</span></a><a href="/kitchen/" class="mg"><em>02</em><b>주방기기·집기</b><ul><li>냉장고</li><li>조리기기</li><li>테이블</li><li>의자</li></ul><span>자세히 보기 →</span></a><a href="/telecom/" class="mg"><em>03</em><b>통신·렌탈</b><ul><li>인터넷</li><li>CCTV</li><li>POS</li><li>키오스크</li><li>정수기</li></ul><span>자세히 보기 →</span></a><a href="/store/" class="mg"><em>04</em><b>매장개설</b><ul><li>인테리어</li><li>간판</li><li>철거</li><li>오픈청소</li></ul><span>자세히 보기 →</span></a><a href="/sanggwon/" class="mg"><em>05</em><b>부동산 상권분석</b><ul></ul><span>자세히 보기 →</span></a><a href="/ops/" class="mg"><em>06</em><b>매장운영</b><ul><li>세무</li><li>노무</li><li>방역</li><li>시설 유지보수</li></ul><span>자세히 보기 →</span></a><a href="/disclosure/" class="mg"><em>07</em><b>가맹 정보공개서</b><ul></ul><span>자세히 보기 →</span></a><a href="/marketing/" class="mg"><em>08</em><b>광고·마케팅</b><ul><li>온라인 광고</li><li>SNS</li><li>메뉴판</li><li>홍보물</li></ul><span>자세히 보기 →</span></a></div>
+    <div class="mgf"><a href="/#how">이용방법</a><a href="/#faq">자주 묻는 질문</a><a href="/#lab">장사연구소</a><a href="/#hq">본사 전용</a><a href="/#apply" data-tab="partner">제휴 · 입점 문의</a><a href="/#apply" class="go">무료 견적 신청 →</a></div>
+  </div>
+</div>
 </header>
 
 <main id="top">
@@ -1220,7 +1304,7 @@ footer .copy{margin-top:22px;font-size:12px;letter-spacing:.1em;color:#5a6374}
       </div>
       <div class="fc">
         <h4>GUIDE</h4>
-        <a href="/#how">이용방법</a><a href="/#lab">장사연구소</a><a href="/#hq">본사 전용</a><a href="/#apply" data-tab="partner">제휴 · 입점 문의</a>
+        <a href="/#how">이용방법</a><a href="/#faq">자주 묻는 질문</a><a href="/#lab">장사연구소</a><a href="/#hq">본사 전용</a><a href="/#apply" data-tab="partner">제휴 · 입점 문의</a>
       </div>
       <div class="fc">
         <h4>CONTACT</h4>
@@ -1315,7 +1399,7 @@ document.querySelectorAll("[data-pick]").forEach(function(a){
   f.innerHTML='<button type="button" data-contact="phone" aria-label="전화 상담" title="전화 상담">'+ph+'</button><button type="button" data-contact="kakao" aria-label="카카오톡 상담" title="카카오톡 상담">'+kk+'</button><button type="button" class="tp" aria-label="맨 위로">TOP</button>';
   document.body.appendChild(f);
   f.querySelector(".tp").addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});
-  var list=[["top","메인"],["service","서비스"],["why","왜 프차차"],["lab","장사연구소"],["deal","거래 방식"],["road","가는 길"],["apply","견적 신청"]];
+  var list=[["top","메인"],["service","서비스"],["why","왜 프차차"],["lab","장사연구소"],["deal","거래 방식"],["road","가는 길"],["faq","자주 묻는 질문"],["apply","견적 신청"]];
   if(!document.getElementById("road")||!document.getElementById("service")) return;
   var n=document.createElement("nav"); n.className="snav"; n.setAttribute("aria-label","구역 바로가기");
   list.forEach(function(x){ if(!document.getElementById(x[0])) return; var a=document.createElement("a"); a.href="#"+x[0]; a.textContent=x[1]; a.setAttribute("data-s",x[0]); n.appendChild(a); });
@@ -1330,6 +1414,15 @@ document.querySelectorAll("[data-pick]").forEach(function(a){
   }
   window.addEventListener("scroll",function(){ if(!tick){ tick=true; requestAnimationFrame(mark); } },{passive:true});
   mark();
+})();
+/* 전체 메뉴 펼침 */
+(function(){
+  var b=document.querySelector(".allbtn"), m=document.getElementById("mega"); if(!b||!m) return;
+  function set(o){ m.hidden=!o; b.setAttribute("aria-expanded",o?"true":"false"); }
+  b.addEventListener("click",function(e){ e.stopPropagation(); set(m.hidden); });
+  m.addEventListener("click",function(e){ if(e.target.closest("a,.mgx")) set(false); });
+  document.addEventListener("click",function(e){ if(!m.hidden && !e.target.closest("header")) set(false); });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape" && !m.hidden){ set(false); b.focus(); } });
 })();
 /* "무료 견적" 버튼 : 신청서 칸이 바로 보이도록 내려가기 */
 function toForm(){
