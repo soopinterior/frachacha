@@ -1226,6 +1226,9 @@ footer .copy{margin-top:22px;font-size:12px;letter-spacing:.1em;color:#5a6374}
   .faq summary{padding:20px 2px;font-size:16.5px;gap:12px}
   .faq p{padding:0 2px 22px 30px;font-size:15px}
 }
+/* v18 : 큰 배경 글자 - 금빛으로 진하게, 화면 너비에 맞춰 가운데 */
+#service::after,#lab::after{left:50%;transform:translateX(-50%);bottom:-.17em;font-size:9.4vw;font-weight:800;letter-spacing:.06em;color:#cdb07a;background:linear-gradient(180deg,#b8975a 0%,#d6bd8c 55%,#eadcbd 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;opacity:.62}
+@media (min-width:2000px){#service::after,#lab::after{font-size:188px}}
 </style>
 </head>
 <body class="sub">
