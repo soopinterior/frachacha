@@ -21,6 +21,8 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/images/kakao-profile.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"프차차","alternateName":["FRACHACHA","프차차 FCC","frachacha"],"url":"https://frachacha.kr/","inLanguage":"ko"}</script>
+<meta name="keywords" content="프차차, FRACHACHA, 프랜차이즈 비교견적, 식자재, 포장용기, 주방기기, 매장 렌탈, 가맹 정보공개서">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"프차차","alternateName":"FRACHACHA","url":"https://frachacha.kr/","logo":"https://frachacha.kr/images/kakao-profile.png","telephone":"+82-10-9041-6268"}</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
@@ -1323,6 +1325,33 @@ footer .copy{margin-top:22px;font-size:12px;letter-spacing:.1em;color:#5a6374}
   .dkey{padding:26px 20px}.dkey b{font-size:36px}.dkey strong{font-size:18px;margin-top:14px}
   .dsv{padding:26px 22px}.dsv em{font-size:32px}.dsv b{font-size:20px}
   .ddps{grid-template-columns:1fr;gap:10px}.ddp{padding:22px 20px 18px}.ddp b{font-size:18px}
+}
+/* v21 : 구매·유통 페이지 - 식자재 큰 칸, 품목 사진 칸 */
+.sfood{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.sfp{border-radius:28px 28px 28px 120px;overflow:hidden;box-shadow:0 40px 60px -40px rgba(11,26,61,.4)}
+.sfp img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.sft .ey{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.34em;color:var(--gold)}
+.sft h2{margin:16px 0 0;font-size:44px;font-weight:800;letter-spacing:-.04em;line-height:1.25;color:var(--deep)}
+.sft h2 em{font-style:normal;color:var(--gold)}
+.sft p{margin:20px 0 30px;font-size:17.5px;line-height:1.8;color:#4b5565}
+#sgoods{background:var(--ivory)}
+.spcs{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.spc{display:flex;flex-direction:column;border-radius:18px;background:#fff;border:1px solid #ece7dd;overflow:hidden;transition:transform .35s,box-shadow .35s,border-color .35s}
+.spc:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 22px 38px -22px rgba(11,26,61,.32)}
+.sph{display:grid;place-items:center;aspect-ratio:1/1;background:#f3eee4;overflow:hidden}
+.sph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.spc:hover .sph img{transform:scale(1.05)}
+.sph svg{width:84px;height:84px;fill:none;stroke:var(--deep);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.spc b{padding:20px 20px 0;font-size:19px;font-weight:800;letter-spacing:-.03em;color:var(--deep)}
+.spc small{padding:8px 20px 22px;font-size:14px;line-height:1.6;color:#6b7482}
+@media (max-width:1100px){.spcs{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:820px){
+  .sfood{grid-template-columns:1fr;gap:26px}
+  .sfp{border-radius:20px 20px 20px 70px}
+  .sft h2{font-size:32px}.sft p{font-size:16px;margin:14px 0 22px}
+  .spcs{grid-template-columns:repeat(2,1fr);gap:10px}
+  .spc b{padding:14px 14px 0;font-size:16.5px}.spc small{padding:6px 14px 16px;font-size:13px}
+  .sph svg{width:60px;height:60px}
 }
 </style>
 </head>
