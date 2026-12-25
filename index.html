@@ -1229,6 +1229,69 @@ footer .copy{margin-top:22px;font-size:12px;letter-spacing:.1em;color:#5a6374}
 /* v18 : 큰 배경 글자 - 금빛으로 진하게, 화면 너비에 맞춰 가운데 */
 #service::after,#lab::after{left:50%;transform:translateX(-50%);bottom:-.17em;font-size:9.4vw;font-weight:800;letter-spacing:.06em;color:#cdb07a;background:linear-gradient(180deg,#a07d3f 0%,#c4a567 55%,#dcc698 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;opacity:.85}
 @media (min-width:2000px){#service::after,#lab::after{font-size:188px}}
+/* v19 : 통신·렌탈 페이지 - 렌탈 품목 칸, 매장 유형별 추천, 통신사 칸 */
+.rnav{background:#fff;border-bottom:1px solid #ece7dd}
+.rnav .wrap{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.rnav .wrap::-webkit-scrollbar{display:none}
+.rnav a{flex:none;padding:16px 18px;font-size:15.5px;font-weight:600;color:#4b5565;white-space:nowrap;border-bottom:2px solid transparent}
+.rnav a:hover{color:var(--deep);border-bottom-color:var(--gold)}
+.rnav a:last-child{margin-left:auto;color:var(--gold)}
+#rental,#rpick,#internet{scroll-margin-top:96px}
+.rtiles{display:grid;grid-template-columns:repeat(8,1fr);gap:14px}
+.rtile{display:flex;flex-direction:column;align-items:center;gap:14px;padding:26px 8px 20px;border-radius:18px;background:var(--ivory);border:1px solid #efe9dd;transition:transform .35s,box-shadow .35s,background .35s,border-color .35s}
+.rtile:hover{transform:translateY(-5px);background:#fff;border-color:var(--gold);box-shadow:0 18px 34px -18px rgba(11,26,61,.3)}
+.rtile svg,.ri svg{width:66px;height:66px;fill:none;stroke:var(--deep);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.rtile b{font-size:16px;font-weight:700;letter-spacing:-.02em;color:var(--deep)}
+#rpick{background:var(--ivory)}
+.rpick{display:grid;grid-template-columns:230px 1fr;gap:34px;align-items:start}
+.rtabs{display:flex;flex-direction:column;gap:10px}
+.rtabs button{padding:16px 22px;border-radius:99px;border:1px solid #e3ddd0;background:#fff;font:inherit;font-size:16.5px;font-weight:600;color:#4b5565;text-align:left;cursor:pointer;transition:.3s}
+.rtabs button:hover{border-color:var(--deep);color:var(--deep)}
+.rtabs button[aria-selected=true]{background:var(--deep);border-color:var(--deep);color:#fff;box-shadow:0 14px 26px -14px rgba(11,26,61,.6)}
+.rpane{display:none;grid-template-columns:repeat(4,1fr);gap:14px}
+.rpane.on{display:grid}
+.rcard,.ncard{display:flex;flex-direction:column;padding:26px 22px 22px;border-radius:18px;background:#fff;border:1px solid #ece7dd;transition:transform .35s,box-shadow .35s,border-color .35s}
+.rcard:hover,.ncard:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 20px 36px -20px rgba(11,26,61,.3)}
+.ri{display:grid;place-items:center;height:112px;margin-bottom:18px;border-radius:12px;background:var(--ivory)}
+.rcard b,.ncard b{font-size:19px;font-weight:800;letter-spacing:-.03em;color:var(--deep)}
+.rcard small,.ncard small{margin-top:8px;font-size:14px;color:#6b7482}
+.rcard em{margin-top:16px;padding-top:14px;border-top:1px solid #f0ebe0;font-style:normal;font-size:14px;font-weight:700;color:var(--gold)}
+.rmall{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:34px;padding:28px 34px;border-radius:20px;background:#0b1a3d;background-image:radial-gradient(520px 220px at 92% 0%,rgba(169,138,79,.34),transparent 70%)}
+.rmall b{display:block;font-size:21px;font-weight:800;letter-spacing:-.03em;color:#fff}
+.rmall span{display:block;margin-top:6px;font-size:15px;color:#b9c2d6}
+.rmall a{flex:none;height:50px;display:inline-flex;align-items:center;padding:0 28px;border-radius:99px;background:#d9c596;color:#0b1a3d;font-size:15.5px;font-weight:700;transition:.3s}
+.rmall a:hover{background:#fff}
+.carrs{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.carr{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:118px;padding:16px 8px;border-radius:16px;background:#fff;border:1px solid #ece7dd;text-align:center}
+.carr b{font-size:20px;font-weight:800;letter-spacing:-.03em;color:var(--deep)}
+.carr span{margin-top:8px;font-size:13px;color:#7b8494}
+.ncards{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:14px}
+.ncard{padding:20px 16px 20px;text-align:center;align-items:center}
+.ncard .ri{width:100%;height:92px;margin-bottom:14px}
+.ncard .ri svg{width:44px;height:44px}
+.ncard b{font-size:17px}
+@media (max-width:1100px){
+  .rtiles{grid-template-columns:repeat(4,1fr)}
+  .rpick{grid-template-columns:1fr;gap:20px}
+  .rtabs{flex-direction:row;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+  .rtabs button{flex:none;padding:12px 20px;font-size:15.5px}
+  .carrs,.ncards{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:720px){
+  .rnav a{padding:13px 12px;font-size:14.5px}
+  .rtiles{gap:8px}
+  .rtile{padding:16px 2px 13px;gap:9px;border-radius:14px}
+  .rtile svg{width:36px;height:36px}
+  .rtile b{font-size:13px}
+  .rpane{grid-template-columns:repeat(2,1fr);gap:10px}
+  .rcard{padding:16px 14px}
+  .ri{height:84px;margin-bottom:12px}.ri svg{width:42px;height:42px}
+  .rcard b,.ncard b{font-size:16px}.rcard small{font-size:12.5px}
+  .rmall{flex-direction:column;align-items:flex-start;padding:24px 22px}
+  .rmall b{font-size:18px}.rmall a{width:100%;justify-content:center}
+  .carrs,.ncards{grid-template-columns:repeat(2,1fr);gap:8px}
+  .carr{min-height:88px}.carr b{font-size:17px}
+}
 </style>
 </head>
 <body>
