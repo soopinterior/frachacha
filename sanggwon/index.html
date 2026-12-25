@@ -1292,6 +1292,38 @@ footer .copy{margin-top:22px;font-size:12px;letter-spacing:.1em;color:#5a6374}
   .carrs,.ncards{grid-template-columns:repeat(2,1fr);gap:8px}
   .carr{min-height:88px}.carr b{font-size:17px}
 }
+/* v20 : 가맹 정보공개서 페이지 - 핵심 세 가지, 상담 분야, 분쟁 유형 */
+.dkeys{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.dkey{padding:38px 30px 34px;border-radius:20px;background:var(--ivory);border:1px solid #efe9dd;text-align:center}
+.dkey b{display:block;font-size:46px;font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--gold)}
+.dkey strong{display:block;margin-top:20px;font-size:20px;font-weight:800;letter-spacing:-.03em;color:var(--deep)}
+.dkey p{margin:10px 0 0;font-size:15.5px;line-height:1.7;color:#5b6472}
+#dsvc{background:#080d18;background-image:radial-gradient(900px 420px at 88% 0%,rgba(36,62,128,.42),transparent 70%),radial-gradient(700px 380px at 4% 100%,rgba(169,138,79,.22),transparent 70%)}
+#dsvc .hd h2{color:#fff}#dsvc .hd span{color:#b9c2d6}#dsvc .hd::before{color:#d9c596}#dsvc .wrap>.hd h2::after{background:#d9c596}
+.dsvs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.dsv{display:flex;flex-direction:column;padding:36px 30px 30px;border-radius:20px;background:rgba(255,255,255,.05);border:1px solid rgba(217,197,150,.26);transition:transform .35s,background .35s,border-color .35s}
+.dsv:hover{transform:translateY(-6px);background:rgba(255,255,255,.09);border-color:#d9c596}
+.dsv em{font-style:normal;font-size:40px;font-weight:800;letter-spacing:-.03em;line-height:1;color:#d9c596}
+.dsv small{margin-top:22px;font-size:12.5px;font-weight:600;letter-spacing:.22em;color:#d9c596}
+.dsv b{margin-top:8px;font-size:23px;font-weight:800;letter-spacing:-.03em;color:#fff}
+.dsv p{margin:12px 0 0;font-size:15px;line-height:1.7;color:#b9c2d6}
+.dsv ul{list-style:none;margin:20px 0 0;padding:18px 0 0;border-top:1px solid rgba(255,255,255,.12)}
+.dsv li{position:relative;padding:5px 0 5px 18px;font-size:15.5px;color:#e6eaf2}
+.dsv li::before{content:"";position:absolute;left:0;top:14px;width:7px;height:7px;border-radius:50%;background:#d9c596}
+.dsv span{margin-top:auto;padding-top:22px;font-size:14.5px;font-weight:700;color:#d9c596}
+.ddps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ddp{padding:28px 26px 24px;border-radius:18px;background:#fff;border:1px solid #ece7dd;transition:border-color .3s,box-shadow .3s}
+.ddp:hover{border-color:var(--gold);box-shadow:0 20px 36px -22px rgba(11,26,61,.3)}
+.ddp b{display:block;font-size:20px;font-weight:800;letter-spacing:-.03em;color:var(--deep)}
+.ddp p{margin:8px 0 0;font-size:15px;color:#5b6472}
+.ddp span{display:flex;align-items:center;gap:10px;margin-top:18px;padding-top:16px;border-top:1px solid #f0ebe0;font-size:14px;color:#4b5565}
+.ddp span em{flex:none;font-style:normal;font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--deep);color:#fff}
+@media (max-width:960px){.dkeys,.dsvs{grid-template-columns:1fr}.ddps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:720px){
+  .dkey{padding:26px 20px}.dkey b{font-size:36px}.dkey strong{font-size:18px;margin-top:14px}
+  .dsv{padding:26px 22px}.dsv em{font-size:32px}.dsv b{font-size:20px}
+  .ddps{grid-template-columns:1fr;gap:10px}.ddp{padding:22px 20px 18px}.ddp b{font-size:18px}
+}
 </style>
 </head>
 <body class="sub">

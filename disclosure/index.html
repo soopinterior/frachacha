@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>가맹 정보공개서 | 프차차</title>
 <meta name="naver-site-verification" content="957c368699eb0a25b6041ef665f4f4d022ba562e" />
-<meta name="description" content="가맹 정보공개서, 계약 전에 먼저 — 가맹 정보공개서와 관련해 상담이 필요하면 신청해 주세요.">
+<meta name="description" content="가맹사업의 첫 단추, 정보공개서부터 — 정보공개서 등록과 가맹계약서, 운영 매뉴얼, 분쟁 예방까지 전문가 상담으로 연결해 드립니다.">
 <link rel="canonical" href="https://frachacha.kr/disclosure/">
 <meta name="theme-color" content="#0b1a3d">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="프차차">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="가맹 정보공개서 | 프차차">
-<meta property="og:description" content="가맹 정보공개서, 계약 전에 먼저 — 가맹 정보공개서와 관련해 상담이 필요하면 신청해 주세요.">
+<meta property="og:description" content="가맹사업의 첫 단추, 정보공개서부터 — 정보공개서 등록과 가맹계약서, 운영 매뉴얼, 분쟁 예방까지 전문가 상담으로 연결해 드립니다.">
 <meta property="og:url" content="https://frachacha.kr/disclosure/">
 <meta property="og:image" content="https://frachacha.kr/images/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -1292,6 +1292,38 @@ footer .copy{margin-top:22px;font-size:12px;letter-spacing:.1em;color:#5a6374}
   .carrs,.ncards{grid-template-columns:repeat(2,1fr);gap:8px}
   .carr{min-height:88px}.carr b{font-size:17px}
 }
+/* v20 : 가맹 정보공개서 페이지 - 핵심 세 가지, 상담 분야, 분쟁 유형 */
+.dkeys{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.dkey{padding:38px 30px 34px;border-radius:20px;background:var(--ivory);border:1px solid #efe9dd;text-align:center}
+.dkey b{display:block;font-size:46px;font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--gold)}
+.dkey strong{display:block;margin-top:20px;font-size:20px;font-weight:800;letter-spacing:-.03em;color:var(--deep)}
+.dkey p{margin:10px 0 0;font-size:15.5px;line-height:1.7;color:#5b6472}
+#dsvc{background:#080d18;background-image:radial-gradient(900px 420px at 88% 0%,rgba(36,62,128,.42),transparent 70%),radial-gradient(700px 380px at 4% 100%,rgba(169,138,79,.22),transparent 70%)}
+#dsvc .hd h2{color:#fff}#dsvc .hd span{color:#b9c2d6}#dsvc .hd::before{color:#d9c596}#dsvc .wrap>.hd h2::after{background:#d9c596}
+.dsvs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.dsv{display:flex;flex-direction:column;padding:36px 30px 30px;border-radius:20px;background:rgba(255,255,255,.05);border:1px solid rgba(217,197,150,.26);transition:transform .35s,background .35s,border-color .35s}
+.dsv:hover{transform:translateY(-6px);background:rgba(255,255,255,.09);border-color:#d9c596}
+.dsv em{font-style:normal;font-size:40px;font-weight:800;letter-spacing:-.03em;line-height:1;color:#d9c596}
+.dsv small{margin-top:22px;font-size:12.5px;font-weight:600;letter-spacing:.22em;color:#d9c596}
+.dsv b{margin-top:8px;font-size:23px;font-weight:800;letter-spacing:-.03em;color:#fff}
+.dsv p{margin:12px 0 0;font-size:15px;line-height:1.7;color:#b9c2d6}
+.dsv ul{list-style:none;margin:20px 0 0;padding:18px 0 0;border-top:1px solid rgba(255,255,255,.12)}
+.dsv li{position:relative;padding:5px 0 5px 18px;font-size:15.5px;color:#e6eaf2}
+.dsv li::before{content:"";position:absolute;left:0;top:14px;width:7px;height:7px;border-radius:50%;background:#d9c596}
+.dsv span{margin-top:auto;padding-top:22px;font-size:14.5px;font-weight:700;color:#d9c596}
+.ddps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ddp{padding:28px 26px 24px;border-radius:18px;background:#fff;border:1px solid #ece7dd;transition:border-color .3s,box-shadow .3s}
+.ddp:hover{border-color:var(--gold);box-shadow:0 20px 36px -22px rgba(11,26,61,.3)}
+.ddp b{display:block;font-size:20px;font-weight:800;letter-spacing:-.03em;color:var(--deep)}
+.ddp p{margin:8px 0 0;font-size:15px;color:#5b6472}
+.ddp span{display:flex;align-items:center;gap:10px;margin-top:18px;padding-top:16px;border-top:1px solid #f0ebe0;font-size:14px;color:#4b5565}
+.ddp span em{flex:none;font-style:normal;font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--deep);color:#fff}
+@media (max-width:960px){.dkeys,.dsvs{grid-template-columns:1fr}.ddps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:720px){
+  .dkey{padding:26px 20px}.dkey b{font-size:36px}.dkey strong{font-size:18px;margin-top:14px}
+  .dsv{padding:26px 22px}.dsv em{font-size:32px}.dsv b{font-size:20px}
+  .ddps{grid-template-columns:1fr;gap:10px}.ddp{padding:22px 20px 18px}.ddp b{font-size:18px}
+}
 </style>
 </head>
 <body class="sub">
@@ -1342,8 +1374,8 @@ footer .copy{margin-top:22px;font-size:12px;letter-spacing:.1em;color:#5a6374}
   <div class="wrap">
     <p class="crumb"><a href="../">프차차</a> &nbsp;›&nbsp; <b>가맹 정보공개서</b></p>
     <span class="ey">가맹 정보공개서 상담</span>
-    <h1>가맹 정보공개서,<br>계약 전에 먼저</h1>
-    <p class="lead">가맹 정보공개서와 관련해 상담이 필요하면 신청해 주세요.</p>
+    <h1>가맹사업의 첫 단추,<br>정보공개서부터</h1>
+    <p class="lead">정보공개서 등록과 가맹계약서, 운영 매뉴얼, 분쟁 예방까지 전문가 상담으로 연결해 드립니다.</p>
     <a href="#apply" class="btn btn-blue">무료 상담 신청하기</a>
   </div>
 </section>
@@ -1355,6 +1387,29 @@ footer .copy{margin-top:22px;font-size:12px;letter-spacing:.1em;color:#5a6374}
     <p class="note">※ 상담 가능한 품목과 범위는 제휴 진행에 따라 달라질 수 있습니다. 접수 후 담당자가 안내드립니다.</p>
   </div>
 </section>
+
+<section class="sec" id="dwhy">
+  <div class="wrap">
+    <div class="hd" data-en="WHY FIRST"><h2>서류가 먼저입니다</h2><span>준비되지 않으면 가맹점 모집을 시작할 수 없습니다</span></div>
+    <div class="dkeys"><div class="dkey"><b>등록</b><strong>정보공개서 등록</strong><p>가맹점을 모집하려면 먼저 정보공개서를 등록해야 합니다.</p></div><div class="dkey"><b>14일</b><strong>계약 전 제공</strong><p>가맹 희망자에게 정보공개서를 준 날부터 14일이 지나야 계약하거나 가맹금을 받을 수 있습니다.</p></div><div class="dkey"><b>매년</b><strong>정기 변경등록</strong><p>재무 현황과 가맹점 수처럼 바뀐 내용은 해마다 기한 안에 고쳐 등록해야 합니다.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="dsvc">
+  <div class="wrap">
+    <div class="hd" data-en="SERVICE"><h2>상담 분야</h2><span>가맹사업 준비부터 운영까지, 전문가 상담으로 연결해 드립니다</span></div>
+    <div class="dsvs"><a href="#apply" class="dsv" data-want="정보공개서 · 가맹계약서 상담"><em>01</em><small>법적 기반</small><b>정보공개서 · 가맹계약서</b><p>가맹점 모집 전에 갖춰야 하는 서류를 준비하는 단계입니다.</p><ul><li>정보공개서 새로 작성 · 등록</li><li>변경등록 · 정기 갱신</li><li>업종에 맞는 가맹계약서 검토</li></ul><span>상담 신청 →</span></a><a href="#apply" class="dsv" data-want="프랜차이즈 매뉴얼 상담"><em>02</em><small>운영 표준</small><b>프랜차이즈 매뉴얼</b><p>어느 매장에서나 같은 결과가 나오도록 운영 기준을 문서로 만드는 단계입니다.</p><ul><li>상담 · 개설 매뉴얼</li><li>매장운영 · 주방운영 매뉴얼</li><li>마케팅 매뉴얼</li></ul><span>상담 신청 →</span></a><a href="#apply" class="dsv" data-want="분쟁 예방 · 자문 상담"><em>03</em><small>위험 관리</small><b>분쟁 예방 · 자문</b><p>본부와 가맹점 사이에 생길 수 있는 다툼을 미리 살피는 단계입니다.</p><ul><li>분쟁 위험 사전 점검</li><li>가맹점과의 갈등 대응 자문</li><li>본부 임직원 예방 교육</li></ul><span>상담 신청 →</span></a></div>
+  </div>
+</section>
+
+<section class="sec" id="ddis">
+  <div class="wrap">
+    <div class="hd" data-en="DISPUTE"><h2>자주 생기는 분쟁 여섯 가지</h2><span>대부분 돈과 관련된 문제에서 시작됩니다</span></div>
+    <div class="ddps"><div class="ddp"><b>예상매출</b><p>예상매출액을 부풀려 알렸는지</p><span><em>제9조</em>허위 · 과장 정보 제공 금지</span></div><div class="ddp"><b>가맹금 반환</b><p>계약 해지 · 미개점 때 돌려받는 돈</p><span><em>제10조</em>가맹금 반환 요건</span></div><div class="ddp"><b>필수품목 · 공급가</b><p>본부가 공급하는 물품과 가격</p><span><em>제11조</em>가맹계약서 기재 사항</span></div><div class="ddp"><b>점포환경개선</b><p>리뉴얼 · 이전 비용 부담</p><span><em>제12조의2</em>본부의 비용 분담</span></div><div class="ddp"><b>영업지역</b><p>가까운 곳 추가 출점</p><span><em>제12조의4</em>영업지역 침해 금지</span></div><div class="ddp"><b>광고 · 판촉비</b><p>가맹점이 나눠 내는 광고비</p><span><em>제12조의6</em>집행 내역 통보</span></div></div>
+    <p class="note">※ 조문은 「가맹사업거래의 공정화에 관한 법률」 기준의 일반 안내이며 법률 자문이 아닙니다. 정확한 내용과 기한은 법령과 전문가 상담으로 확인해 주세요. 상담 가능한 범위는 제휴 진행에 따라 달라질 수 있습니다.</p>
+  </div>
+</section>
+<script>document.addEventListener("click",function(e){var a=e.target.closest("[data-want]");if(!a)return;var m=document.getElementById("q-memo"),w=a.dataset.want;if(m&&m.value.indexOf(w)<0)m.value=(m.value?m.value.replace(/\s+$/,"")+", ":"")+w;});</script>
 
 <section class="sec">
   <div class="wrap">
