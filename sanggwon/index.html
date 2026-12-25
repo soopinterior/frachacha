@@ -1379,7 +1379,10 @@ footer .copy{margin-top:22px;font-size:12px;letter-spacing:.1em;color:#5a6374}
 .mkt i.mq{background:#eef1f7;color:#35456b}
 .mkc a{margin-top:auto;padding-top:16px;font-size:14.5px;font-weight:700;color:var(--gold)}
 .mkempty{padding:40px 0;text-align:center;color:#6b7482}
-@media (min-width:961px){.cats a{padding-left:7px;padding-right:7px;font-size:14.5px}}
+@media (min-width:961px){.cats a{padding-left:5px;padding-right:5px;font-size:14px}}
+.mk3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:960px){.mk3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.mk3{grid-template-columns:1fr}}
 @media (max-width:960px){.mkgrid{grid-template-columns:1fr}}
 @media (min-width:961px){.mgg{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:640px){.mkcards{grid-template-columns:1fr}.mksearch input{height:54px;font-size:16px;padding:0 18px}.mkc.on{transform:scale(1.02)}}
@@ -1404,6 +1407,7 @@ footer .copy{margin-top:22px;font-size:12px;letter-spacing:.1em;color:#5a6374}
       <button type="button" class="allbtn" aria-expanded="false" aria-controls="mega"><i></i><span>전체 메뉴</span></button>
       <nav class="cats" aria-label="서비스 분야">
         <a href="../maker/">제조사 DB</a>
+        <a href="../pack/">용기·포장재</a>
         <a href="../supply/">구매·유통</a>
         <a href="../kitchen/">주방기기·집기</a>
         <a href="../telecom/">통신·렌탈</a>
@@ -1421,7 +1425,7 @@ footer .copy{margin-top:22px;font-size:12px;letter-spacing:.1em;color:#5a6374}
 <div class="mega" id="mega" hidden>
   <div class="wrap">
     <div class="mgh"><b>전체 서비스</b><span>필요한 분야를 골라 보세요</span><button type="button" class="mgx" aria-label="전체 메뉴 닫기">닫기 ✕</button></div>
-    <div class="mgg"><a href="../maker/" class="mg"><em>00</em><b>제조사 DB</b><ul><li>도시락·조리식품</li><li>밀키트·반조리</li><li>소스·양념·액상</li><li>스낵·가공식품</li></ul><span>자세히 보기 →</span></a><a href="../supply/" class="mg"><em>01</em><b>구매·유통</b><ul><li>식자재</li><li>포장용기</li><li>소모품</li><li>유니폼</li><li>세제</li><li>위생용품</li></ul><span>자세히 보기 →</span></a><a href="../kitchen/" class="mg"><em>02</em><b>주방기기·집기</b><ul><li>냉장고</li><li>조리기기</li><li>테이블</li><li>의자</li></ul><span>자세히 보기 →</span></a><a href="../telecom/" class="mg"><em>03</em><b>통신·렌탈</b><ul><li>인터넷</li><li>CCTV</li><li>POS</li><li>키오스크</li><li>정수기</li></ul><span>자세히 보기 →</span></a><a href="../store/" class="mg"><em>04</em><b>매장개설</b><ul><li>인테리어</li><li>간판</li><li>철거</li><li>오픈청소</li></ul><span>자세히 보기 →</span></a><a href="../sanggwon/" class="mg"><em>05</em><b>부동산 상권분석</b><ul></ul><span>자세히 보기 →</span></a><a href="../ops/" class="mg"><em>06</em><b>매장운영</b><ul><li>세무</li><li>노무</li><li>방역</li><li>시설 유지보수</li></ul><span>자세히 보기 →</span></a><a href="../disclosure/" class="mg"><em>07</em><b>가맹 정보공개서</b><ul></ul><span>자세히 보기 →</span></a><a href="../marketing/" class="mg"><em>08</em><b>광고·마케팅</b><ul><li>온라인 광고</li><li>SNS</li><li>메뉴판</li><li>홍보물</li></ul><span>자세히 보기 →</span></a></div>
+    <div class="mgg"><a href="../maker/" class="mg"><em>00</em><b>제조사 DB</b><ul><li>도시락·조리식품</li><li>밀키트·반조리</li><li>소스·양념·액상</li><li>스낵·가공식품</li></ul><span>자세히 보기 →</span></a><a href="../pack/" class="mg"><em>00</em><b>용기·포장재</b><ul><li>포장용기</li><li>봉투</li><li>인쇄 포장재</li></ul><span>자세히 보기 →</span></a><a href="../supply/" class="mg"><em>01</em><b>구매·유통</b><ul><li>식자재</li><li>포장용기</li><li>소모품</li><li>유니폼</li><li>세제</li><li>위생용품</li></ul><span>자세히 보기 →</span></a><a href="../kitchen/" class="mg"><em>02</em><b>주방기기·집기</b><ul><li>냉장고</li><li>조리기기</li><li>테이블</li><li>의자</li></ul><span>자세히 보기 →</span></a><a href="../telecom/" class="mg"><em>03</em><b>통신·렌탈</b><ul><li>인터넷</li><li>CCTV</li><li>POS</li><li>키오스크</li><li>정수기</li></ul><span>자세히 보기 →</span></a><a href="../store/" class="mg"><em>04</em><b>매장개설</b><ul><li>인테리어</li><li>간판</li><li>철거</li><li>오픈청소</li></ul><span>자세히 보기 →</span></a><a href="../sanggwon/" class="mg"><em>05</em><b>부동산 상권분석</b><ul></ul><span>자세히 보기 →</span></a><a href="../ops/" class="mg"><em>06</em><b>매장운영</b><ul><li>세무</li><li>노무</li><li>방역</li><li>시설 유지보수</li></ul><span>자세히 보기 →</span></a><a href="../disclosure/" class="mg"><em>07</em><b>가맹 정보공개서</b><ul></ul><span>자세히 보기 →</span></a><a href="../marketing/" class="mg"><em>08</em><b>광고·마케팅</b><ul><li>온라인 광고</li><li>SNS</li><li>메뉴판</li><li>홍보물</li></ul><span>자세히 보기 →</span></a></div>
     <div class="mgf"><a href="../#how">이용방법</a><a href="../#faq">자주 묻는 질문</a><a href="../#lab">장사연구소</a><a href="../#hq">본사 전용</a><a href="#apply" data-tab="partner">제휴 · 입점 문의</a><a href="#apply" class="go">무료 견적 신청 →</a></div>
   </div>
 </div>
@@ -1476,6 +1480,7 @@ footer .copy{margin-top:22px;font-size:12px;letter-spacing:.1em;color:#5a6374}
     <div class="hd" data-en="MORE"><h2>다른 분야도 보기</h2></div>
     <div class="others">
       <a href="../maker/">제조사 DB</a>
+      <a href="../pack/">용기·포장재</a>
       <a href="../supply/">구매·유통</a>
       <a href="../kitchen/">주방기기·집기</a>
       <a href="../telecom/">통신·렌탈</a>
@@ -1612,7 +1617,7 @@ footer .copy{margin-top:22px;font-size:12px;letter-spacing:.1em;color:#5a6374}
       </div>
       <div class="fc two">
         <h4>SERVICE</h4>
-        <a href="../maker/">제조사 DB</a><a href="../supply/">구매·유통</a><a href="../kitchen/">주방기기·집기</a><a href="../telecom/">통신·렌탈</a><a href="../store/">매장개설</a><a href="../sanggwon/">부동산 상권분석</a><a href="../ops/">매장운영</a><a href="../disclosure/">가맹 정보공개서</a><a href="../marketing/">광고·마케팅</a>
+        <a href="../maker/">제조사 DB</a><a href="../pack/">용기·포장재</a><a href="../supply/">구매·유통</a><a href="../kitchen/">주방기기·집기</a><a href="../telecom/">통신·렌탈</a><a href="../store/">매장개설</a><a href="../sanggwon/">부동산 상권분석</a><a href="../ops/">매장운영</a><a href="../disclosure/">가맹 정보공개서</a><a href="../marketing/">광고·마케팅</a>
       </div>
       <div class="fc">
         <h4>GUIDE</h4>
